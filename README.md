@@ -1,6 +1,6 @@
 # Tubeum
 
-**Das spielbare Röhrenradio-Museum** – Webradio mit dem Aussehen, der Bedienung und dem Klang historischer Röhrenradios.
+**Vintage tube radio simulator** – Webradio mit dem Aussehen, der Bedienung und dem Klang historischer Röhrenradios.
 
 **▶ App öffnen: https://oxi75.github.io/tubeum/**
 
