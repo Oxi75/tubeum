@@ -1,6 +1,6 @@
 # Hinweise zu Bestandteilen Dritter
 
-RetroRadio enthält die folgenden Open-Source-Bibliotheken. Für sie gelten ausschließlich
+Tubeum enthält die folgenden Open-Source-Bibliotheken. Für sie gelten ausschließlich
 die jeweils unten wiedergegebenen Lizenzen.
 
 | Paket | Version | Lizenz | Zweck |

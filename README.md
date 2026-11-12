@@ -1,8 +1,8 @@
-# RetroRadio
+# Tubeum
 
-Webradio mit dem Aussehen, der Bedienung und dem Klang alter Röhrenradios.
+**Das spielbare Röhrenradio-Museum** – Webradio mit dem Aussehen, der Bedienung und dem Klang historischer Röhrenradios.
 
-**▶ App öffnen: https://oxi75.github.io/retroradio/**
+**▶ App öffnen: https://oxi75.github.io/tubeum/**
 
 Erstes Gerät ist der Volksempfänger **VE 301 Wn**: Röhren, die erst aufheizen müssen,
 eine Skalenscheibe, die sich beim Abstimmen dreht, Rauschen und Pfeifen zwischen den Sendern,
@@ -11,7 +11,7 @@ Freischwinger-Lautsprechers. Dahinter laufen echte Internet-Radiosender.
 
 ## Installieren
 
-RetroRadio ist eine Web-App (PWA) und läuft im Browser – ohne App-Store.
+Tubeum ist eine Web-App (PWA) und läuft im Browser – ohne App-Store.
 
 - **Android (Chrome):** Seite öffnen → Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm hinzufügen“
 - **iPhone/iPad (Safari):** Seite öffnen → Teilen-Symbol → „Zum Home-Bildschirm“
@@ -39,7 +39,7 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 - **„eingeschränkt“** in der Senderliste: Manche Sender erlauben dem Browser keine
   Klangbearbeitung. Sie spielen dann ohne Röhrenklang, nur mit Rauschen und Abstimmeffekt.
 - Programme, Sendernamen und Marken gehören den jeweiligen Rundfunkanbietern.
-  RetroRadio steht in keiner Verbindung zu ihnen.
+  Tubeum steht in keiner Verbindung zu ihnen.
 
 ## Rechtliches
 

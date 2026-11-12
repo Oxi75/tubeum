@@ -1,6 +1,6 @@
 # Changelog
 
-Alle nennenswerten Änderungen an RetroRadio. Format nach
+Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
@@ -32,5 +32,5 @@ Erste Version: Machbarkeitsnachweis mit dem Volksempfänger VE 301 Wn.
 - Zwei Abspielmodi: „voll“ (Sender erlaubt Klangbearbeitung) und „eingeschränkt“
 - Sperrbildschirm-Steuerung (Media Session)
 
-[Unveröffentlicht]: https://github.com/Oxi75/retroradio
-[0.1.0]: https://github.com/Oxi75/retroradio
+[Unveröffentlicht]: https://github.com/Oxi75/tubeum
+[0.1.0]: https://github.com/Oxi75/tubeum
