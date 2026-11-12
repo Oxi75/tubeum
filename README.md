@@ -44,6 +44,7 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 ## Rechtliches
 
 © 2026 Oxi75 – alle Rechte vorbehalten, siehe [LICENSE](LICENSE).
+Die App darf jeder kostenlos nutzen – den Link gern weitergeben!
 Verwendete Open-Source-Bestandteile: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 Änderungen: [CHANGELOG.md](CHANGELOG.md).
 

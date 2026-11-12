@@ -5,14 +5,17 @@ Alle Rechte vorbehalten.
 1. Diese Software („RetroRadio“) einschließlich aller Radio-Skins (Grafiken, Skalen,
    Manifeste, Klangprofile) und der zugehörigen Dokumentation ist urheberrechtlich geschützt.
 
-2. Erlaubt ist die private, nicht-kommerzielle Nutzung der unter
-   https://oxi75.github.io/retroradio/ bereitgestellten Web-App, einschließlich ihrer
-   Installation als App auf eigenen Geräten.
+2. Jede Person darf die unter https://oxi75.github.io/retroradio/ bereitgestellte Web-App
+   kostenlos privat nutzen und als App auf eigenen Geräten installieren.
+   Den Link weiterzugeben und die App zu empfehlen ist ausdrücklich erwünscht.
 
 3. Ohne vorherige schriftliche Zustimmung des Rechteinhabers ist es nicht gestattet,
-   die Software, die Skins oder Teile davon zu kopieren, zu verändern, zu dekompilieren,
-   weiterzuverbreiten, öffentlich zugänglich zu machen, zu verkaufen oder darauf
-   aufbauende Werke zu erstellen – soweit dies nicht gesetzlich ausdrücklich erlaubt ist.
+   - die Dateien der Software oder der Skins (oder Teile davon) zu kopieren und selbst
+     anzubieten, z. B. auf einer anderen Website, in einer anderen App oder als Download,
+   - die Software oder die Skins zu verändern, zu dekompilieren oder darauf aufbauende
+     Werke zu erstellen,
+   - die Software oder die Skins zu verkaufen oder anderweitig kommerziell zu verwerten,
+   soweit dies nicht gesetzlich ausdrücklich erlaubt ist.
 
 4. Ausgenommen sind die in THIRD-PARTY-NOTICES.md aufgeführten Bestandteile Dritter.
    Für sie gelten ausschließlich deren eigene Lizenzen.
@@ -25,7 +28,8 @@ Alle Rechte vorbehalten.
    Vorsatz und grobe Fahrlässigkeit beschränkt, soweit gesetzlich zulässig.
 
 ----------------------------------------------------------------------------------------
-Summary (English): Copyright (c) 2026 Oxi75. All rights reserved. Private, non-commercial
-use of the hosted web app is permitted. Any copying, modification, redistribution or
-commercial use of the software or its radio skins requires prior written permission.
+Summary (English): Copyright (c) 2026 Oxi75. All rights reserved. Anyone may use the hosted
+web app for free and install it on their own devices; sharing the link is welcome. Copying
+and re-hosting the app files or radio skins, modifying them, or using them commercially
+requires prior written permission.
 Third-party components are licensed under their own terms (see THIRD-PARTY-NOTICES.md).
