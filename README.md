@@ -27,8 +27,17 @@ Tubeum ist eine Web-App (PWA) und läuft im Browser – ohne App-Store.
 | mittlerer Knopf | Abstimmung (dreht die Skalenscheibe) |
 | rechter Knopf | Rückkopplung: lauter und trennschärfer – zu weit aufgedreht pfeift es |
 | ☰ oben rechts | Senderliste: Sender suchen und auf eine Frequenz legen |
+| Kreis oben rechts | Röhren: schwarz = aus, grau → rot = heizen auf |
+| Röhren-Symbol oben rechts | gefüllt = Röhrenklang, durchgestrichen = Originalton (siehe unten) |
 
 Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
+
+- **Zoomen:** mit zwei Fingern, Doppeltippen neben die Knöpfe oder Strg + Mausrad. Gezoomt mit einem
+  Finger verschieben; die Lupe oben führt zurück zur Gesamtansicht.
+- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – z. B. zur Rückseite.
+  Die Rückseite des VE 301 Wn ist vorerst ein Platzhalter; Fotos folgen.
+- **Neue Version:** Die App meldet sich mit „Neue Version verfügbar“ – antippen zum Aktualisieren.
+  Die Versionsnummer steht unten in der Senderliste.
 
 ## Gut zu wissen
 
@@ -36,8 +45,9 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
   gespeichert. Es gibt kein Konto, keine Werbung und kein Tracking.
 - Die App verbindet sich mit den **Servern der Radiosender** (zum Abspielen) und bei der
   Sendersuche mit **radio-browser.info** (freie Senderdatenbank).
-- **„eingeschränkt“** in der Senderliste: Manche Sender erlauben dem Browser keine
+- **„Originalton“** statt **„Röhrenklang“**: Manche Sender erlauben dem Browser keine
   Klangbearbeitung. Sie spielen dann ohne Röhrenklang, nur mit Rauschen und Abstimmeffekt.
+  Die Sendersuche zeigt das schon vor dem Speichern an.
 - Programme, Sendernamen und Marken gehören den jeweiligen Rundfunkanbietern.
   Tubeum steht in keiner Verbindung zu ihnen.
 
