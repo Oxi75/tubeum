@@ -10,6 +10,25 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 - Radios als `.radio`-Datei importieren, Radio-Auswahl („Regal“)
 - Saba Freiburg Vollautomatic: Tastenreihe, UKW, magisches Auge, Abstimm-Automatik
 - Skin-Editor (privat, wird nicht veröffentlicht)
+- Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
+
+## [0.3.0] – 2026-11-13
+
+### Geändert
+- VE 301 Wn komplett aus eigenen Fotos des Geräts (Schaub, Pforzheim):
+  - Vorderseite perspektivisch entzerrt, mit dem echten Skalenfenster und der festen Marke
+  - Skalenscheibe wie im Original (0–100), Sendernamen an den historischen Frequenzen
+    (Stuttgart 574 kHz, Berlin 841 kHz, Deutschlandsender 191 kHz …); Eichung mit
+    wellenlängen-linearem Drehkondensator
+  - Knöpfe als perspektivisch gezeichnete Riffelknöpfe: beim Drehen laufen Riffeln und
+    Zeigerstrich mit, das Licht bleibt stehen
+- Netz- und Wellenschalter sitzen wieder dort, wo sie hingehören: als Kippschalter auf der
+  Rückseite (Netz unten links, „Lang/Mittel“ unten rechts); der Entbrummer ist ein drehbarer Trimmer
+
+### Hinzugefügt
+- Echte Rückseite und Detailansicht „Rückwand abgenommen“ (Lautsprecher, Röhren, Chassis)
+- Ansichten schräg von links und rechts, linke Seite, von oben links/rechts und von unten
+- Skin-Format: perspektivischer Riffelknopf (`knob`) als Alternative zum Knopfbild
 
 ## [0.2.0] – 2026-11-13
 
