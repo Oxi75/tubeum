@@ -12,6 +12,11 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 - Skin-Editor (privat, wird nicht veröffentlicht)
 - Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
 
+## [0.5.2] – 2026-11-14
+
+### Geändert
+- VE 301 Wn: verstellter Entbrummer brummt kräftiger (ca. 5 dB); im Optimum unverändert leise
+
 ## [0.5.1] – 2026-11-14
 
 ### Behoben
