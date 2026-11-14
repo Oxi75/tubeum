@@ -12,6 +12,45 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 - Skin-Editor (privat, wird nicht veröffentlicht)
 - Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
 
+## [0.5.0] – 2026-11-14
+
+### Geändert
+- VE 301 Wn komplett aus der neuen Fotoserie:
+  - alle Ansichten retuschiert: gleichmäßige Ausleuchtung, störende Spiegelungen gedämpft
+    (natürlicher Glanz bleibt), nachgeschärft
+  - einheitliche „Kameraposition“: senkrechte Kanten aufgerichtet, alle Rundgang-Ansichten gleich
+    groß und auf derselben Fußlinie
+  - Rundgang lückenlos alle 45° (rechte Seite aus der gespiegelten linken), dazu drei Ansichten von oben
+  - Rückseite mit den echten Befestigungsschrauben als Tippflächen zum Abnehmen der Rückwand
+- **Fließendes Drehen**: Wechsel im Rundgang (z. B. von vorn nach hinten zu den Schaltern) drehen
+  das Gerät sichtbar über alle Zwischenwinkel; Wischen blendet sanft zum Nachbarwinkel über
+- Bei abgenommener Rückwand sind Netzschalter, Wellenschalter und Entbrummer direkt am Chassis bedienbar
+
+### Entfernt
+- Unteransicht (in der neuen Fotoserie nicht enthalten)
+
+## [0.4.0] – 2026-11-14
+
+### Hinzugefügt
+- **Feldstärke je Sender** (schwach / mittel / stark), einstellbar in der Senderliste:
+  starke Sender sind lauter und über einen breiteren Skalenbereich zu hören (ein starker Nachbar
+  überdeckt einen schwachen), schwache bleiben verrauscht; bei starken Sendern pfeift die
+  Rückkopplung früher. Die Startbelegung hat gemischte Feldstärken.
+- **Rückwand abnehmen**: auf eine Befestigungsschraube der Rückseite tippen; in der geöffneten
+  Ansicht setzt ein Tipp auf eine Schraube die Rückwand wieder ein. Beim ersten Besuch leuchten
+  die Schrauben kurz auf.
+- Skin-Format: Tippflächen zu anderen Ansichten (`viewLink`), Schwundregelung (`sound.agc`)
+
+### Geändert
+- VE 301 Wn: Frontknöpfe in braunem Bakelit ohne Zeigerstrich, wie im Original
+- **Entbrummer wirkt hörbar**: verstellt brummt das Gerät kräftig (50 Hz), im Optimum bleibt ein
+  leises Restbrummen. Er startet leicht verstellt – man sucht das Minimum.
+- Kleine Regler (Entbrummer) lassen sich in jede Richtung wischen; größere Greiffläche am Handy
+
+### Behoben
+- Knopfstellungen wurden nach einer Bewegung mit dem Stand vom Anfang der Bewegung gespeichert;
+  jetzt zählt die Endstellung (auch beim Verlassen der Seite)
+
 ## [0.3.0] – 2026-11-13
 
 ### Geändert
