@@ -21,8 +21,10 @@ Tubeum ist eine Web-App (PWA) und läuft im Browser – ohne App-Store.
 
 | Element | Funktion |
 |---|---|
-| Kippschalter rechts | Ein/Aus – die Röhren brauchen etwa 20 Sekunden |
-| Kippschalter links | Mittelwelle / Langwelle |
+| Kippschalter hinten links | Ein/Aus – die Röhren brauchen etwa 20 Sekunden |
+| Kippschalter hinten rechts | Langwelle (oben) / Mittelwelle (unten) |
+| Entbrummer hinten | auf leisestes Brummen einstellen (wischen) |
+| Schrauben der Rückwand | antippen nimmt die Rückwand ab – und setzt sie wieder ein |
 | linker Knopf | Lautstärke |
 | mittlerer Knopf | Abstimmung (dreht die Skalenscheibe) |
 | rechter Knopf | Rückkopplung: lauter und trennschärfer – zu weit aufgedreht pfeift es |
@@ -34,8 +36,10 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 
 - **Zoomen:** mit zwei Fingern, Doppeltippen neben die Knöpfe oder Strg + Mausrad. Gezoomt mit einem
   Finger verschieben; die Lupe oben führt zurück zur Gesamtansicht.
-- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – z. B. zur Rückseite.
-  Die Rückseite des VE 301 Wn ist vorerst ein Platzhalter; Fotos folgen.
+- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – z. B. zur Rückseite,
+  wo Netz- und Wellenschalter sitzen. Das Gerät dreht sich dabei sichtbar herum.
+- **Feldstärke:** In der Senderliste kann jeder Sender schwach, mittel oder stark sein – starke
+  Sender sind lauter und breiter, schwache rauschen mehr.
 - **Neue Version:** Die App meldet sich mit „Neue Version verfügbar“ – antippen zum Aktualisieren.
   Die Versionsnummer steht unten in der Senderliste.
 
