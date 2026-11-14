@@ -12,6 +12,14 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 - Skin-Editor (privat, wird nicht veröffentlicht)
 - Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
 
+## [0.5.1] – 2026-11-14
+
+### Behoben
+- VE 301 Wn: Schrägansichten vollständig freigestellt – bei „schräg von rechts“ und „schräg von
+  hinten rechts“ fehlte die Seitenwand, bei mehreren Schrägansichten die untere Ecke
+- Rückseite: nur noch die oberen Schrauben nehmen die Rückwand ab, damit ein Tipp auf die
+  Schalter nicht versehentlich die Rückwand öffnet
+
 ## [0.5.0] – 2026-11-14
 
 ### Geändert
