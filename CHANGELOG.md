@@ -12,6 +12,16 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 - Skin-Editor (privat, wird nicht veröffentlicht)
 - Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
 
+## [0.5.3] – 2026-11-15
+
+### Geändert
+- VE 301 Wn: alle Ansichten aus Andreas' eigenen Freistellungen (vollständig, saubere Kanten)
+- Farben über alle Ansichten angeglichen: einheitliches dunkles Bakelitbraun, Farbstiche vom
+  Tageslicht und von der Wand (blau, türkis, violett) entfernt; Helligkeit wie in den Fotos
+- Netzkabel endet am Gehäuse statt ins Leere zu hängen
+- Rückwand abgenommen: Spiegelungen des Lautsprechers in den Innenwänden entfernt
+- Starke Glanzpunkte auf dem Gehäuse gedämpft
+
 ## [0.5.2] – 2026-11-14
 
 ### Geändert
