@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "radios": [
+    {
+      "id": "owf56",
+      "name": "Groß-Super-Stereo 56",
+      "manufacturer": "OWF Rundfunkwerke",
+      "year": 1956,
+      "format": 4,
+      "file": "owf56.radio",
+      "size": 2241254,
+      "sha256": "d535887b7750fa8cc052f37ca8a7a048d3ae30bc6f17647e3e022639178d23e4"
+    }
+  ]
+}

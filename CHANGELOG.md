@@ -4,13 +4,27 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
-## [Unveröffentlicht]
+## [0.13.0] – 2026-11-24
 
-### Geplant
-- Radios als `.radio`-Datei importieren, Radio-Auswahl („Regal“)
-- Saba Freiburg Vollautomatic: Tastenreihe, UKW, magisches Auge, Abstimm-Automatik
-- Skin-Editor (privat, wird nicht veröffentlicht)
-- Rundgang mit gleichmäßigen Fotos (Stativ, alle 15°) für stufenloses Drehen des Geräts
+### Neu
+- **Radioregal und Radio-Katalog:** Radios laden, aktualisieren und entfernen, `.radio`-Dateien
+  öffnen; Suche im Katalog
+- **Vorführradio „Groß-Super-Stereo 56“** (Fantasiegerät): Stereo mit Anzeigeröhre EMM801
+  (Stereo-Quadrat), Ferro-Kopter, Mono-Taste, Sendersuchlauf, Klangregler Tiefen/Höhen,
+  Plattenspieler-Taste – wird beim ersten Start automatisch geladen und lässt sich entfernen
+- **Plattenspieler/Tonband:** eigene Musik über die Tasten TA/TB, wahlweise mit Platten- oder
+  Bandcharakter; die Dateien bleiben auf dem Gerät
+- **Englische Oberfläche** (umschaltbar)
+- Tastenreihen, Klangregler und Klangregister, magische Augen verschiedener Röhrentypen,
+  drehbare Ferritantenne, Kurzwelle und UKW
+- **Webradio-Klang:** Sender wie im Webradio (Stereo, volle Bandbreite), Röhrenklang und
+  Originalton gleich laut
+- Radio-Dateien tragen eine Formatstufe: neue Versionen lesen ältere Dateien, ältere Versionen
+  melden verständlich, wenn eine Datei eine neuere App braucht
+
+### Geändert
+- Radios kommen jetzt aus dem Radio-Katalog. Der **VE 301 Wn** ist vorübergehend nicht dabei –
+  er kommt mit überarbeiteten Bildern zurück. Gespeicherte Sender bleiben erhalten.
 
 ## [0.5.3] – 2026-11-15
 

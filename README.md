@@ -4,10 +4,12 @@
 
 **▶ App öffnen: https://oxi75.github.io/tubeum/**
 
-Erstes Gerät ist der Volksempfänger **VE 301 Wn**: Röhren, die erst aufheizen müssen,
-eine Skalenscheibe, die sich beim Abstimmen dreht, Rauschen und Pfeifen zwischen den Sendern,
-eine Rückkopplung, die bei zu viel Gefühl losheult – und der dünne Klang eines
-Freischwinger-Lautsprechers. Dahinter laufen echte Internet-Radiosender.
+Röhren, die erst aufheizen müssen, eine Skala, die beim Einschalten zu leuchten beginnt, Rauschen
+und Pfeifen zwischen den Sendern, ein magisches Auge, das mit der Musik zuckt – und der Klang
+eines alten Röhrenradios. Dahinter laufen echte Internet-Radiosender.
+
+Zum Start ist das Vorführradio **„Groß-Super-Stereo 56“** dabei – ein Fantasiegerät, kein echtes
+Modell. Weitere Radios kommen nach und nach in den **Radio-Katalog**.
 
 ## Installieren
 
@@ -17,18 +19,20 @@ Tubeum ist eine Web-App (PWA) und läuft im Browser – ohne App-Store.
 - **iPhone/iPad (Safari):** Seite öffnen → Teilen-Symbol → „Zum Home-Bildschirm“
 - **PC (Chrome/Edge):** Seite öffnen → Installieren-Symbol in der Adressleiste
 
-## Bedienung
+## Bedienung (Groß-Super-Stereo 56)
 
 | Element | Funktion |
 |---|---|
-| Kippschalter hinten links | Ein/Aus – die Röhren brauchen etwa 20 Sekunden |
-| Kippschalter hinten rechts | Langwelle (oben) / Mittelwelle (unten) |
-| Entbrummer hinten | auf leisestes Brummen einstellen (wischen) |
-| Schrauben der Rückwand | antippen nimmt die Rückwand ab – und setzt sie wieder ein |
-| linker Knopf | Lautstärke |
-| mittlerer Knopf | Abstimmung (dreht die Skalenscheibe) |
-| rechter Knopf | Rückkopplung: lauter und trennschärfer – zu weit aufgedreht pfeift es |
-| ☰ oben rechts | Senderliste: Sender suchen und auf eine Frequenz legen |
+| Taste AUS / LW MW KW UKW | Ausschalten bzw. Wellenbereich wählen – die Röhren brauchen etwa 25 Sekunden |
+| Taste TA | Plattenspieler: spielt eigene Musik (MP3 usw., bleibt auf dem Gerät) |
+| Lautstärke | linker großer Knopf |
+| Sender | rechter großer Knopf |
+| Tiefen, Höhen | kleine Knöpfe unten |
+| Ferro-Kopter | kleiner Knopf links oben: dreht die Antenne – Sender auf LW/MW werden je nach Richtung lauter oder leiser |
+| Suchlauf ◀◀ ▶▶ | fährt zum nächsten gut empfangbaren Sender (erneut drücken hält an) |
+| Mono | schaltet auf Mono |
+| Anzeigeröhre | zwei Leuchtbalken zeigen die Abstimmung; das kleine Quadrat leuchtet bei Stereo-Empfang (nur UKW) |
+| ☰ oben rechts | Senderliste: Sender suchen und auf eine Frequenz legen; Radioregal |
 | Kreis oben rechts | Röhren: schwarz = aus, grau → rot = heizen auf |
 | Röhren-Symbol oben rechts | gefüllt = Röhrenklang, durchgestrichen = Originalton (siehe unten) |
 
@@ -36,12 +40,20 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 
 - **Zoomen:** mit zwei Fingern, Doppeltippen neben die Knöpfe oder Strg + Mausrad. Gezoomt mit einem
   Finger verschieben; die Lupe oben führt zurück zur Gesamtansicht.
-- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – z. B. zur Rückseite,
-  wo Netz- und Wellenschalter sitzen. Das Gerät dreht sich dabei sichtbar herum.
+- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – Rückseite, Seiten,
+  und mit einem Tipp auf die Rückwand ein Blick ins Innere.
 - **Feldstärke:** In der Senderliste kann jeder Sender schwach, mittel oder stark sein – starke
   Sender sind lauter und breiter, schwache rauschen mehr.
 - **Neue Version:** Die App meldet sich mit „Neue Version verfügbar“ – antippen zum Aktualisieren.
   Die Versionsnummer steht unten in der Senderliste.
+- **Sprache:** Deutsch oder Englisch, unten in der Senderliste umschaltbar.
+
+## Radioregal und Radio-Katalog
+
+- **Radioregal** (☰ → Radioregal): alle Radios auf diesem Gerät – antippen schaltet um.
+- **Radio-Katalog durchsuchen** (letztes Feld im Regal): Radios laden, aktualisieren und wieder
+  entfernen. Eine `.radio`-Datei, die du z. B. per Mail bekommen hast, öffnest du dort ebenfalls.
+- Ein Radio entfernen geht auch im Menü ☰ – deine Sender für dieses Radio bleiben gespeichert.
 
 ## Gut zu wissen
 
