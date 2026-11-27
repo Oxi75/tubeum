@@ -4,6 +4,32 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.21.3] – 2026-11-27
+
+### Neu
+- **Gemeinsame Senderliste** für alle Radios, bearbeitbar im Radioregal (Menü ☰); je Radio auf eine
+  **eigene Liste** umschaltbar; Senderlisten **exportieren und importieren**
+- **Startbelegung nur öffentlich-rechtlich**, soweit möglich auf historischen Frequenzen – auch
+  Auslandssender auf Lang-, Mittel- und Kurzwelle
+- **Radio-Katalog mit Quelle:** Tubeum-Katalog (jetzt im eigenen Repo tubeum-radios), eigene
+  Adressen, Ordner bzw. Radio-Dateien auf dem Gerät
+- **Radio aus dem Regal nehmen** im Info-Fenster bzw. per Rechtsklick/langem Antippen; das Regal
+  zeigt, welches Radio läuft, mit „zurück zum Radio“
+- Neues Radio im Katalog: **„unbekannt aus Shanghai“** (Roly, 1933) mit Skalenscheibe und
+  Facettenknöpfen
+- **TA/TB:** Umschalten zwischen Radioklang und bestem Klang der Datei
+- Lautstärkeabhängige Röhrenverzerrung, Freischwinger-Lautsprecher, Facettenknöpfe; Wischen über
+  Schrägansichten stufenweise nach oben und unten
+
+### Geändert
+- Radios stehen immer aufrecht und werden eingepasst; „Ansicht drehen“ dreht nur das Radio, Menü
+  und Knöpfe bleiben oben
+- Senderliste im Hochformat: Name unter der Frequenz, Symbole für Klang und Feldstärke
+- Neues Info-Fenster: was Tubeum ist, woher die Radios kommen, kurzer Datenschutz
+- `.radio`-Dateien enthalten keine Senderlisten mehr; sie ändern sich nur noch, wenn sich am Radio
+  etwas ändert. Hinweis, wenn ein Radio eine neuere App-Version braucht
+- Die bisherigen Senderlisten werden nicht übernommen – es gilt einmal die neue Startbelegung
+
 ## [0.13.0] – 2026-11-24
 
 ### Neu

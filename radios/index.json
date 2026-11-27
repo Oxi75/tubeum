@@ -2,14 +2,24 @@
   "format": 1,
   "radios": [
     {
+      "id": "unbekannt-aus-shanghai",
+      "name": "unbekannt aus Shanghai",
+      "manufacturer": "Roly",
+      "year": 1933,
+      "format": 6,
+      "file": "unbekannt-aus-shanghai.radio",
+      "size": 2632563,
+      "sha256": "da7e3a627ff933cd9de6bd715e639ea2f39d33486233d01d0f06739cb9e61b96"
+    },
+    {
       "id": "owf56",
       "name": "Groß-Super-Stereo 56",
       "manufacturer": "OWF Rundfunkwerke",
       "year": 1956,
       "format": 4,
       "file": "owf56.radio",
-      "size": 2241254,
-      "sha256": "d535887b7750fa8cc052f37ca8a7a048d3ae30bc6f17647e3e022639178d23e4"
+      "size": 2241235,
+      "sha256": "5bc846c9512037ff943b2442d89da479b32eaba90f6180a169d5462e1c38be93"
     }
   ]
 }

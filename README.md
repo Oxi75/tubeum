@@ -8,8 +8,10 @@ Röhren, die erst aufheizen müssen, eine Skala, die beim Einschalten zu leuchte
 und Pfeifen zwischen den Sendern, ein magisches Auge, das mit der Musik zuckt – und der Klang
 eines alten Röhrenradios. Dahinter laufen echte Internet-Radiosender.
 
-Zum Start ist das Vorführradio **„Groß-Super-Stereo 56“** dabei – ein Fantasiegerät, kein echtes
-Modell. Weitere Radios kommen nach und nach in den **Radio-Katalog**.
+Tubeum selbst bringt kein Radiomodell mit – die Radios kommen aus dem **Radio-Katalog**
+([tubeum-radios](https://github.com/Oxi75/tubeum-radios)) oder als `.radio`-Datei. Beim ersten
+Start lädt die App das Vorführradio **„Groß-Super-Stereo 56“** – ein Fantasiegerät, kein echtes
+Modell. Ebenfalls im Katalog: **„unbekannt aus Shanghai“** (Roly, 1933) mit Skalenscheibe.
 
 ## Installieren
 
@@ -50,10 +52,25 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 
 ## Radioregal und Radio-Katalog
 
-- **Radioregal** (☰ → Radioregal): alle Radios auf diesem Gerät – antippen schaltet um.
-- **Radio-Katalog durchsuchen** (letztes Feld im Regal): Radios laden, aktualisieren und wieder
-  entfernen. Eine `.radio`-Datei, die du z. B. per Mail bekommen hast, öffnest du dort ebenfalls.
-- Ein Radio entfernen geht auch im Menü ☰ – deine Sender für dieses Radio bleiben gespeichert.
+- **Radioregal** (☰ → Radioregal): alle Radios auf diesem Gerät – antippen schaltet um. Oben steht,
+  welches Radio gerade läuft, mit „zurück zum Radio“.
+- **Radio aus dem Regal nehmen:** im Info-Fenster (i am Schild) per Papierkorb oder mit Rechtsklick
+  bzw. langem Antippen. Das laufende Radio lässt sich nicht herausnehmen. Deine Sender bleiben.
+- **Radio-Katalog durchsuchen** (letztes Feld im Regal): Radios laden und aktualisieren. Oben wählst
+  du die Quelle – den Tubeum-Katalog, eine eigene Adresse oder einen Ordner bzw. Radio-Dateien auf
+  deinem Gerät. Eine einzelne `.radio`-Datei, die du z. B. per Mail bekommen hast, öffnest du dort
+  ebenfalls.
+
+## Senderlisten
+
+- **Eine gemeinsame Senderliste für alle Radios:** Jedes Radio empfängt die Sender, die auf seiner
+  Skala liegen. Bearbeiten im Radioregal über das Menü ☰ oben links.
+- **Eigene Liste für ein Radio:** im Senderpanel des Radios umschalten (z. B. nur amerikanische
+  Sender für ein amerikanisches Radio) – sie beginnt als Kopie der gemeinsamen.
+- **Exportieren und Importieren** als Datei. Senderlisten stecken weder in der App noch in
+  `.radio`-Dateien.
+- Die Startbelegung enthält nur öffentlich-rechtliche Sender, soweit möglich auf ihren historischen
+  Frequenzen.
 
 ## Gut zu wissen
 
