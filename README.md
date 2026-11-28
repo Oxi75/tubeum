@@ -74,8 +74,13 @@ Knöpfe mit dem Finger im Kreis drehen, am PC auch mit dem Mausrad.
 
 ## Gut zu wissen
 
-- **Daten bleiben auf deinem Gerät.** Senderliste und Knopfstellungen werden nur lokal im Browser
-  gespeichert. Es gibt kein Konto, keine Werbung und kein Tracking.
+- **Daten bleiben auf deinem Gerät.** Senderlisten, Einstellungen, Radios und eigene Musik werden
+  nur lokal im Browser gespeichert. Es gibt kein Konto, keine Werbung und kein Tracking.
+- **Einmalige Zählung:** Beim ersten Start fragt Tubeum, ob es einmal anonym an
+  [GoatCounter](https://www.goatcounter.com/help/privacy) melden darf, dass es genutzt wird –
+  Sprache, Betriebssystem und ungefähres Land (aus der IP-Adresse, die nicht gespeichert wird).
+  Keine Cookies, kein Wiedererkennen, danach keine weiteren Meldungen. Ohne diese Zustimmung lässt
+  sich die App nicht nutzen.
 - Die App verbindet sich mit den **Servern der Radiosender** (zum Abspielen) und bei der
   Sendersuche mit **radio-browser.info** (freie Senderdatenbank).
 - **„Originalton“** statt **„Röhrenklang“**: Manche Sender erlauben dem Browser keine

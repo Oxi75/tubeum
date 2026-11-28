@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.22.0] – 2026-11-28
+
+### Neu
+- **Einmalige anonyme Zählung:** Beim ersten Start fragt Tubeum, ob es einmal an GoatCounter melden
+  darf, dass es genutzt wird (Sprache, Betriebssystem, ungefähres Land – keine Cookies, kein
+  Wiedererkennen). Ohne Zustimmung lässt sich die App nicht nutzen. Bestehende Installationen
+  werden einmal beim nächsten Start gefragt
+
+### Geändert
+- Radio-Katalog im Hochformat: Name und Knöpfe überlappen nicht mehr; das laufende Radio ist besser
+  lesbar hervorgehoben
+
 ## [0.21.3] – 2026-11-27
 
 ### Neu
