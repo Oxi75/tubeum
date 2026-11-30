@@ -28,8 +28,8 @@
       "year": 1956,
       "format": 4,
       "file": "owf56.radio",
-      "size": 2241235,
-      "sha256": "5bc846c9512037ff943b2442d89da479b32eaba90f6180a169d5462e1c38be93"
+      "size": 2241298,
+      "sha256": "e66f55d73e58d5927f040964b3f3c538565669d7571237b2fd3378d825a908e4"
     },
     {
       "id": "zaunkoenig",
@@ -40,6 +40,16 @@
       "file": "zaunkoenig.radio",
       "size": 2082217,
       "sha256": "a7a236c322f61ae0664ff2c386054c97194b2c9f00749a850d90ecfc61ad014d"
+    },
+    {
+      "id": "philips-sirius",
+      "name": "Sirius 423",
+      "manufacturer": "Philips",
+      "year": 1962,
+      "format": 7,
+      "file": "philips-sirius.radio",
+      "size": 1907368,
+      "sha256": "59bf56e41037b62f66c7569bebcae2e15b74c180b9967b5a1e9784f4787b2aa5"
     }
   ]
 }

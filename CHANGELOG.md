@@ -4,6 +4,22 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.23.4] – 2026-11-30
+
+### Neu
+- Neues Radio im Katalog: **Philips Sirius 423** (1962) aus eigenen Fotos – UKW, LW, MW, KW,
+  Tastenreihe mit SPRACHE-Taste, magisches Auge EM84, Doppelknopf für die Senderwahl (vorn AM,
+  hinten UKW), getrennte Regler für Bässe und Höhen
+- Weitere magische Augen: EM83, EAM86, EM800 und EMM801 (Doppelband)
+- Tubeum Maker: Leuchtfarbe des magischen Auges mit drei Vorschlägen oder eigener Farbe
+- Radio-Dateien können für gedrückte Tasten ein eigenes Bild mit Rechteck und Transparenz
+  mitbringen (Formatstufe 7) – Radios dieser Stufe brauchen Tubeum 0.23.4
+
+### Geändert
+- Magische Augen nach den Schattenbildern von radiomuseum.org abgeglichen: EM80, EM81 und EM85
+  in Fächerform, EM87-Balken überlappen nur bei Vollaussteuerung, Leuchtband türkis
+- Die bisherige „EMM801“ heißt richtig EMM803
+
 ## [0.23.3] – 2026-11-30
 
 ### Neu
