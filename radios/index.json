@@ -12,6 +12,16 @@
       "sha256": "da7e3a627ff933cd9de6bd715e639ea2f39d33486233d01d0f06739cb9e61b96"
     },
     {
+      "id": "ve301wn",
+      "name": "VE 301 Wn",
+      "manufacturer": "diverse (Einheitsgerät), dieses Exemplar: Schaub, Pforzheim",
+      "year": 1933,
+      "format": 6,
+      "file": "ve301wn.radio",
+      "size": 2809655,
+      "sha256": "bf44d9e5c657d3eccd51434c9803bf35eac44fb6817e03dc4010ed4b2b66ab13"
+    },
+    {
       "id": "owf56",
       "name": "Groß-Super-Stereo 56",
       "manufacturer": "OWF Rundfunkwerke",
@@ -20,6 +30,16 @@
       "file": "owf56.radio",
       "size": 2241235,
       "sha256": "5bc846c9512037ff943b2442d89da479b32eaba90f6180a169d5462e1c38be93"
+    },
+    {
+      "id": "zaunkoenig",
+      "name": "Zaunkönig",
+      "manufacturer": "VEB Stern-Radio Berlin (RFT)",
+      "year": 1956,
+      "format": 6,
+      "file": "zaunkoenig.radio",
+      "size": 2082217,
+      "sha256": "a7a236c322f61ae0664ff2c386054c97194b2c9f00749a850d90ecfc61ad014d"
     }
   ]
 }

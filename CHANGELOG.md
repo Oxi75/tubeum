@@ -4,6 +4,21 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.23.3] – 2026-11-30
+
+### Neu
+- Neue Radios im Katalog: **RFT „Zaunkönig“** (VEB Stern-Radio Berlin, 1956) und der
+  **VE 301 Wn** (1933) mit neuen Fotos aller Ansichten
+
+### Geändert
+- Radioregal: Die Radios stehen jetzt in ihren echten Größen nebeneinander – die Maße gelten für das
+  Gerät selbst, nicht für das ganze Bild, und kein Radio wird mehr verzerrt
+
+### Behoben
+- Beim Hoch- und Runterwischen kippt das Radio richtig herum: nach unten wischen (Oberseite
+  ansehen) kippt es nach vorn zum Betrachter
+- Zaunkönig erschien im Regal zehnmal zu groß
+
 ## [0.22.0] – 2026-11-28
 
 ### Neu
