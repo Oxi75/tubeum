@@ -4,6 +4,15 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.23.6] – 2026-12-01
+
+### Neu
+- Einstieg per Link oder QR-Code: `https://oxi75.github.io/tubeum/#datei` öffnet gleich den
+  Radio-Katalog mit **Radio-Datei öffnen** ganz oben – praktisch, wenn man vorab eine
+  .radio-Datei bekommen hat. Der Einstieg gilt nur einmal, danach startet Tubeum normal.
+- iPhone/iPad in Safari: Hinweis, Tubeum erst über Teilen → „Zum Home-Bildschirm“ zu
+  installieren und die Datei dann dort zu öffnen (Safari und installierte App speichern getrennt)
+
 ## [0.23.4] – 2026-11-30
 
 ### Neu
