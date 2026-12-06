@@ -4,6 +4,24 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.37.4] – 2026-12-06
+
+### Geändert
+- **iPhone und iPad:** Dort müssen alle Browser – auch Chrome und Firefox – Apples eigene Technik
+  benutzen. Je nach iOS-Version liefen Sender dadurch am Klang des Radios vorbei: sofort volle
+  Lautstärke nach dem Einschalten, Lautstärkeregler und Röhrenklang ohne Wirkung. Tubeum erkennt
+  das jetzt nach wenigen Sekunden und spielt Sender auf diesem Gerät als „Originalton“. Der
+  Sender bleibt dann stumm, bis die Röhren warm sind, bei zugedrehtem Regler und beim Verstimmen;
+  die Lautstärke regelst du mit den Tasten am Gerät.
+- Tubeum spielt auf dem iPhone auch bei eingeschaltetem Stumm-Schalter (ab iOS 17) und nimmt
+  die Wiedergabe nach einem Anruf oder dem Sperrbildschirm bei der nächsten Berührung wieder auf.
+- Beim ersten Start auf iPhone/iPad erklärt ein Hinweis, was dort nicht geht; ebenso die
+  [Anleitung](ANLEITUNG.md).
+- Info-Fenster: aufklappbare Technik-Angaben zur Wiedergabe – hilfreich für Fehlermeldungen.
+- Richtiggestellt: Geladene Radios brauchen selbst kein Netz, Sender aber schon – ohne Netz
+  spielen nur eigene Schallplatten und Tonbänder.
+- Neues Radio im Katalog: **Philips Capella 663** aus eigenen Fotos.
+
 ## [0.37.0] – 2026-12-06
 
 ### Neu
