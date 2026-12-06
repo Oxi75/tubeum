@@ -22,6 +22,16 @@
       "sha256": "bf44d9e5c657d3eccd51434c9803bf35eac44fb6817e03dc4010ed4b2b66ab13"
     },
     {
+      "id": "grundig4090",
+      "name": "4090 Zauberklang",
+      "manufacturer": "Grundig",
+      "year": 1956,
+      "format": 17,
+      "file": "grundig4090.radio",
+      "size": 2762562,
+      "sha256": "d07618300f6c016dfa28cf7a0b85cc3516f47cacb15dc0ecc342bc03dac51c07"
+    },
+    {
       "id": "owf56",
       "name": "Groß-Super-Stereo 56",
       "manufacturer": "OWF Rundfunkwerke",

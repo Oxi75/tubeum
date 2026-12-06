@@ -4,6 +4,53 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.37.0] – 2026-12-06
+
+### Neu
+- **Bebilderte Anleitung:** [ANLEITUNG.md](ANLEITUNG.md) erklärt Tubeum Schritt für Schritt mit
+  Bildschirmfotos – Installieren, Bedienung, Zoomen und Ansichten, Radioregal und Katalog,
+  Sender & Medien, Datenschutz.
+- Neues Radio im Katalog: **Grundig 4090** (1956) aus eigenen Fotos – acht Tasten mit gedrücktem
+  Bild, drehbare Ferritantenne mit Peilanzeige (wirkt nur bei gedrückter Taste FA), fünf
+  Klangregler als Rändelräder, magisches Auge EM34.
+- **Tubeum Maker** ist jetzt öffentlich: https://oxi75.github.io/tubeum-maker/ – damit baust du
+  eigene Radios als `.radio`-Datei.
+- Weitere magische Augen: **EM71** und **EM72**; die **EM83** kann auch als Stereo-Aussteuerung
+  arbeiten. Der Schirm leuchtet im Schatten schwach mit, wie bei echten Röhren.
+- Radios können mehr: Ferritantenne bewegt Anzeigen (Peilanzeige), eine Taste schaltet die
+  Ferritantenne zu, eigenes Tastenbild bei gedrückter Nachbartaste, magisches Auge seitlich
+  gesehen, Greifflächen in Knopfform.
+
+### Geändert
+- Magische Fächer EM80, EM81 und EM85 als Kuppel wie die echte Röhre; Blickwinkel des magischen
+  Auges in Grad für alle Röhren.
+- Flackernde Zeiger zittern gleichmäßig um eine Zeigerbreite.
+- Radios mit neuen Möglichkeiten (Formatstufe bis 17) brauchen Tubeum 0.37.0 – ältere Versionen
+  lehnen sie ab. Bitte die App aktualisieren („Neue Version verfügbar“ antippen).
+
+## [0.25.2] – 2026-12-02
+
+### Neu
+- **Sender & Medien:** Im Radioregal heißt die Senderliste jetzt „Sender & Medien“ und hat drei
+  Reiter – Sender, Schallplatten, Tonbänder. Jede Liste lässt sich einzeln exportieren und
+  importieren; Schallplatten und Tonbänder als ZIP mit den Musikdateien.
+- **Schallplatten und Tonbänder:** Für jedes Stück wählst du Art und Zustand, und das hört man –
+  Schellack (akustisch oder elektrisch aufgenommen) oder Vinyl, Tonband mit 19, 9,5 oder
+  4,75 cm/s oder Kompaktkassette; sauber, gut erhalten oder abgespielt.
+- Radios mit nur einer TA- oder TB-Taste: Ganz oben im Menü wählst du, ob dort Schallplatten oder
+  Tonbänder spielen.
+- Platte bzw. Band läuft beim Radiowechsel an derselben Stelle weiter.
+
+### Geändert
+- **Sender haben nur noch eine Frequenz** statt eines Wellenbereichs – jedes Radio empfängt, was
+  auf seiner Skala liegt. Kombinierte, überlappende und ausländische Bereiche funktionieren damit
+  von selbst. In der gemeinsamen Liste gibst du die Frequenz in kHz oder MHz ein; am Radio wählst
+  du für die eigene Liste das Band und siehst dessen Bereich.
+- Eine eigene Senderliste beginnt nur mit den Sendern, die das Radio empfangen kann.
+- Eigene Musik wird nur einmal gespeichert, auch wenn sie als Platte und als Band vorkommt.
+- Deine Sender und deine Musik werden beim ersten Start automatisch übernommen. Alte
+  Senderlisten-Dateien lassen sich weiter importieren.
+
 ## [0.23.6] – 2026-12-01
 
 ### Neu

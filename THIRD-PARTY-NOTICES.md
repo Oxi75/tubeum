@@ -7,8 +7,8 @@ die jeweils unten wiedergegebenen Lizenzen.
 |---|---|---|---|
 | preact | 10.29.8 | MIT | Oberfläche |
 | zod | 3.25.76 | MIT | Prüfung der Radio-Beschreibungen |
-| idb-keyval | 6.3.0 | Apache-2.0 | Speichern der Senderliste |
-| fflate | 0.8.2 | MIT | Entpacken der .radio-Dateien |
+| idb-keyval | 6.3.0 | Apache-2.0 | Speichern im Browser (Senderliste, Radios) |
+| fflate | 0.8.2 | MIT | Packen und Entpacken der .radio-Dateien |
 | workbox-core | 7.4.1 | MIT | Offline-Betrieb (Service Worker) |
 | workbox-precaching | 7.4.1 | MIT | Offline-Betrieb (Service Worker) |
 | workbox-routing | 7.4.1 | MIT | Offline-Betrieb (Service Worker) |

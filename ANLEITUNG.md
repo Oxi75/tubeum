@@ -1,0 +1,227 @@
+# Tubeum – Anleitung
+
+Tubeum spielt Internetradio im Gewand historischer Röhrenradios: Die Röhren heizen erst auf, die
+Skala beginnt zu leuchten, zwischen den Sendern rauscht und pfeift es, das magische Auge zuckt mit
+der Musik. Dahinter laufen echte Sender aus dem Internet.
+
+**▶ App öffnen: https://oxi75.github.io/tubeum/**
+
+Die Bilder zeigen das Vorführradio „Groß-Super-Stereo 56“ – ein Fantasiegerät, das Tubeum beim
+ersten Start lädt. Andere Radios sehen anders aus, werden aber genauso bedient.
+
+**Inhalt**
+
+1. [Installieren](#1-installieren)
+2. [Der erste Start](#2-der-erste-start)
+3. [Das Radio bedienen](#3-das-radio-bedienen)
+4. [Zoomen, drehen, hineinschauen](#4-zoomen-drehen-hineinschauen)
+5. [Am Handy](#5-am-handy)
+6. [Das Menü des Radios](#6-das-menü-des-radios)
+7. [Radioregal und Radio-Katalog](#7-radioregal-und-radio-katalog)
+8. [Sender & Medien](#8-sender--medien)
+9. [Info, Sprache, neue Version](#9-info-sprache-neue-version)
+10. [Gut zu wissen](#10-gut-zu-wissen)
+
+---
+
+## 1. Installieren
+
+Tubeum ist eine Web-App und läuft im Browser – ohne App-Store. Installiert startet sie wie eine
+normale App und spielt auch ohne Browserleiste.
+
+- **Android (Chrome):** Seite öffnen → Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm
+  hinzufügen“
+- **iPhone/iPad (Safari):** Seite öffnen → Teilen-Symbol → „Zum Home-Bildschirm“
+- **PC (Chrome/Edge):** Seite öffnen → Installieren-Symbol in der Adressleiste
+
+## 2. Der erste Start
+
+![Begrüßung beim ersten Start](anleitung/willkommen.webp)
+
+Beim ersten Start fragt Tubeum, ob es **einmal** anonym melden darf, dass die App genutzt wird
+(Sprache, Betriebssystem, ungefähres Land – keine Cookies, kein Wiedererkennen). Unten im Fenster
+wählst du die Sprache. Mit **Einverstanden** geht es los: Tubeum lädt das Vorführradio aus dem
+Radio-Katalog und eine Startbelegung mit öffentlich-rechtlichen Sendern.
+
+![Das Vorführradio, ausgeschaltet](anleitung/radio-aus.webp)
+
+## 3. Das Radio bedienen
+
+![Die Bedienelemente](anleitung/radio-uebersicht.webp)
+
+| Nr. | Element | Was es tut |
+|---|---|---|
+| 1 | **Lautstärke** | Knopf im Kreis drehen – mit dem Finger, der Maus oder dem Mausrad |
+| 2 | **Sender** | Abstimmen: Der Zeiger wandert über die Skala. Zwischen den Sendern rauscht und pfeift es; je genauer eingestellt, desto klarer |
+| 3 | **Tasten** | **AUS** schaltet aus, **LW MW KW UKW** wählen den Wellenbereich und schalten ein, **TA** spielt deine Schallplatten (siehe [Sender & Medien](#8-sender--medien)) |
+| 4 | **Tiefen, Höhen** | Klang einstellen |
+| 5 | **Ferro-Kopter** | dreht die Antenne: Sender auf Lang- und Mittelwelle werden je nach Richtung lauter oder leiser |
+| 6 | **Mono** | schaltet auf Mono |
+| 7 | **Suchlauf** | fährt zum nächsten gut empfangbaren Sender (noch einmal drücken hält an) |
+| 8 | **Magisches Auge** | zeigt, wie gut der Sender eingestellt ist; das kleine Feld leuchtet bei Stereo-Empfang |
+| 9 | **Menü ☰** | Senderliste, Radioregal, Info (siehe [Das Menü des Radios](#6-das-menü-des-radios)) |
+| 10 | **Ansichten** | Punkte antippen oder wischen: Rückseite, Seiten, von oben |
+
+### Einschalten und Aufheizen
+
+Eine Wellenbereichstaste drückt man wie beim echten Gerät – das Radio geht an, aber erst müssen
+die Röhren warm werden (etwa 25 Sekunden). Oben rechts zeigt der **Kreis** die Temperatur:
+schwarz = aus, grau → rot = heizt auf, rot = betriebsbereit.
+
+![Statusleiste oben rechts während des Aufheizens](anleitung/statusleiste-heizen.webp)
+
+Dann leuchtet die Skala, das magische Auge glimmt, und der Sender ist zu hören:
+
+![Das Radio eingeschaltet](anleitung/radio-an.webp)
+
+### Die Statusleiste oben rechts
+
+| Symbol | Bedeutung |
+|---|---|
+| **Klang-Symbol** | Röhre = **Röhrenklang** (der Sender läuft durch die ganze Klangkette des Radios). **Originalton** heißt: Der Sender erlaubt keine Klangbearbeitung (siehe [Gut zu wissen](#10-gut-zu-wissen)). Antippen schaltet auf **Webradio-Klang** (Weltkugel) um: Stereo, volle Bandbreite, ohne Röhrenfärbung – noch einmal antippen schaltet zurück. Bei Schallplatten und Tonbändern wählst du so zwischen Radioklang und dem besten Klang der Datei (Noten-Symbol) |
+| **Kreis** | Röhren: schwarz = aus, grau → rot = heizen auf |
+| **Punkt am Menü ☰** | Sender: grün = spielt, orange = lädt, rot = Fehler |
+| **Lupe** | erscheint beim Zoomen – zurück zur Gesamtansicht |
+
+## 4. Zoomen, drehen, hineinschauen
+
+- **Zoomen:** mit zwei Fingern, Doppeltippen neben die Knöpfe oder Strg + Mausrad. Gezoomt
+  verschiebst du das Bild mit einem Finger; die **Lupe** oben führt zurück zur Gesamtansicht.
+
+![Herangezoomt an die Skala](anleitung/zoom.webp)
+
+- **Radio drehen:** wischen (am PC Pfeiltasten) oder die Punkte unten antippen – Rückseite, Seiten,
+  von oben. Wo es mehr zu sehen gibt, steht unten ein weiterer Knopf (hier „Rückwand geöffnet“), oder
+  du tippst auf die Schrauben der Rückwand und schaust ins Innere.
+
+![Die Rückseite](anleitung/rueckseite.webp)
+
+## 5. Am Handy
+
+Hochkant ist ein breites Radio klein. Das Symbol links neben dem Kreis (**Ansicht um 90° drehen**)
+stellt das Radio quer auf den Bildschirm – praktisch, wenn die Bildschirmdrehung gesperrt ist.
+
+| hochkant | um 90° gedreht |
+|---|---|
+| ![Am Handy hochkant](anleitung/handy.webp) | ![Am Handy, Ansicht gedreht](anleitung/handy-gedreht.webp) |
+
+## 6. Das Menü des Radios
+
+Das Menü **☰** oben rechts öffnet die Seitenleiste des Radios:
+
+![Das Menü des Radios](anleitung/menue.webp)
+
+- **Radioregal** ganz oben: zu allen deinen Radios (siehe unten).
+- **Eingestellt:** welcher Wellenbereich, welche Frequenz, welcher Sender.
+- **An der Taste TA spielen:** Hat das Radio nur eine Taste für Plattenspieler bzw. Tonband, wählst
+  du hier, ob dort Schallplatten oder Tonbänder laufen.
+- **Gemeinsame Liste / Eigene Liste:** Normalerweise empfangen alle Radios dieselbe Senderliste. Für
+  ein Radio kannst du eine **eigene Liste** anlegen (z. B. nur amerikanische Sender für ein
+  amerikanisches Radio). Sie beginnt als Kopie der Sender, die dieses Radio empfangen kann.
+- Darunter die **Sender**, nach Wellenbereich – antippen stellt das Radio darauf ein.
+- Ganz unten: **Info & Datenschutz** und die **Sprache**.
+
+## 7. Radioregal und Radio-Katalog
+
+Tubeum bringt selbst kein Radiomodell mit – die App ist das Innenleben, die Radios kommen dazu.
+Im **Radioregal** stehen alle Radios auf diesem Gerät. Antippen schaltet um; oben steht, welches
+zuletzt lief, mit „zurück zum Radio“.
+
+![Das Radioregal](anleitung/regal.webp)
+
+**Radio-Katalog durchsuchen** (das letzte Feld im Regal): Radios laden und aktualisieren. Oben
+wählst du die Quelle – den Tubeum-Katalog, eine eigene Adresse oder einen Ordner bzw.
+Radio-Dateien auf deinem Gerät. Eine einzelne **.radio-Datei**, die du z. B. per Mail bekommen
+hast, öffnest du unten mit **Datei öffnen …** (bei WhatsApp oder Mail die Datei erst speichern).
+
+![Der Radio-Katalog](anleitung/katalog.webp)
+
+**Laden** holt das Radio einmal herunter und schaltet darauf um – danach spielt es auch ohne Netz.
+
+| Ein neues Radio … | … steht im Regal |
+|---|---|
+| ![Zaunkönig nach dem Laden](anleitung/radio-geladen.webp) | ![Regal mit zwei Radios](anleitung/regal-zwei.webp) |
+
+Das **ⓘ** am Schild eines Radios zeigt Hersteller, Baujahr und Maße, schaltet es ein oder nimmt es
+mit dem Papierkorb aus dem Regal (auch per Rechtsklick bzw. langem Antippen). Das laufende Radio
+lässt sich nicht herausnehmen; deine Sender bleiben in jedem Fall erhalten. Im Radioregal stehen die
+Radios in ihren echten Größenverhältnissen.
+
+![Info zu einem Radio](anleitung/radio-info.webp)
+
+## 8. Sender & Medien
+
+Im Radioregal öffnet das Menü **☰** oben links **Sender & Medien** – drei Reiter, alles gilt für
+alle Radios.
+
+### Sender
+
+![Die gemeinsame Senderliste](anleitung/sender.webp)
+
+- Ein Sender hat nur eine **Frequenz** (Eingabe in kHz oder MHz). Jedes Radio empfängt ihn, wenn die
+  Frequenz auf seiner Skala liegt – auch bei ungewöhnlichen oder ausländischen Wellenbereichen.
+- **Feldstärke** schwach, mittel oder stark: Starke Sender sind lauter und breiter, schwache rauschen
+  mehr.
+- **Röhrenklang / Originalton** zeigt, ob der Sender durch die Klangkette des Radios laufen kann.
+- Mit dem **Papierkorb** entfernst du einen Sender, mit einem Tipp auf den Namen bearbeitest du ihn.
+- **Senderliste importieren / exportieren:** als kleine Datei – gut als Sicherung oder zum Umziehen
+  auf ein anderes Gerät.
+
+**Sender hinzufügen:** Name eingeben und **Suchen** – Tubeum sucht in der freien Senderdatenbank
+radio-browser.info. „Nur Sender mit Röhrenklang zeigen“ blendet die anderen aus. Einen Sender
+antippen, eine Frequenz wählen, fertig. Unter **Eigene Stream-Adresse** trägst du einen Sender
+von Hand ein.
+
+![Sender suchen](anleitung/sendersuche.webp)
+
+### Schallplatten und Tonbänder
+
+Radios mit Plattenspieler-Taste (**TA**) spielen deine **Schallplatten**, Radios mit Tonband-Taste
+(**TB**) deine **Tonbänder** – das sind eigene Musikdateien (MP3 usw.). Mit **Musik hinzufügen …**
+wählst du Dateien; für jedes Stück stellst du **Art** und **Zustand** ein, und das hört man:
+
+- Schallplatte: Schellack mit akustischer Aufnahme (vor 1925, sehr schmal), Schellack 78 U/min
+  (rauscht, wenig Höhen) oder Vinyl (leise, voller Klang)
+- Tonband: 19, 9,5 oder 4,75 cm/s (je langsamer, desto dumpfer und verrauschter) oder
+  Kompaktkassette
+- Zustand: sauber, gut erhalten, abgespielt bzw. altes Band
+
+Mit den Pfeilen änderst du die Reihenfolge. Wechselst du das Radio, spielt das neue an derselben
+Stelle weiter. Jede Liste lässt sich als ZIP mit den Musikdateien exportieren und importieren.
+
+| Schallplatten | Tonbänder |
+|---|---|
+| ![Schallplatten](anleitung/schallplatten.webp) | ![Tonbänder](anleitung/tonbaender.webp) |
+
+## 9. Info, Sprache, neue Version
+
+- **Info & Datenschutz** steht ganz unten im Menü des Radios – mit allen Angaben dazu, welche Daten
+  wohin gehen (kurz: fast keine, siehe unten).
+- **Sprache:** Deutsch oder Englisch, ganz unten im Menü umschaltbar.
+- **Neue Version:** Die App meldet sich mit „Neue Version verfügbar“ – antippen zum Aktualisieren.
+  Die Versionsnummer steht unten im Menü.
+
+![Info & Datenschutz](anleitung/info.webp)
+
+## 10. Gut zu wissen
+
+- **Daten bleiben auf deinem Gerät.** Senderlisten, Einstellungen, Radios und eigene Musik werden
+  nur lokal im Browser gespeichert. Es gibt kein Konto, keine Werbung und kein Tracking.
+- **Eigene Musik wird kopiert,** nicht verlinkt: Tubeum legt eine Kopie im Speicher des Browsers ab
+  (jede Datei nur einmal). Die Originaldatei kannst du danach verschieben oder löschen. Wer die
+  Browserdaten löscht oder die App deinstalliert, verliert die Kopie – zur Sicherung die Liste
+  exportieren.
+- **„Originalton“ statt „Röhrenklang“:** Manche Sender erlauben dem Browser keine
+  Klangbearbeitung. Sie spielen dann ohne Röhrenklang, nur mit Rauschen und Abstimmeffekt. Die
+  Sendersuche zeigt das schon vor dem Speichern an.
+- Die App verbindet sich mit den **Servern der Radiosender** (zum Abspielen) und bei der Sendersuche
+  mit **radio-browser.info**.
+- **Einmalige Zählung:** siehe [Der erste Start](#2-der-erste-start) – danach keine weiteren
+  Meldungen. Datenschutz bei [GoatCounter](https://www.goatcounter.com/help/privacy).
+- Programme, Sendernamen und Marken gehören den jeweiligen Rundfunkanbietern. Tubeum steht in
+  keiner Verbindung zu ihnen.
+
+---
+
+© 2026 Oxi75 – alle Rechte vorbehalten. Die App darf jeder kostenlos nutzen – den Link gern
+weitergeben!
