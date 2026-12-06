@@ -32,6 +32,13 @@ normale App und spielt auch ohne Browserleiste.
 - **Android (Chrome):** Seite öffnen → Menü ⋮ → „App installieren“ bzw. „Zum Startbildschirm
   hinzufügen“
 - **iPhone/iPad (Safari):** Seite öffnen → Teilen-Symbol → „Zum Home-Bildschirm“
+
+> **Einschränkung auf iPhone und iPad:** Apple schreibt dort allen Browsern – auch Chrome und
+> Firefox – die eigene Technik vor. Die Lautstärke eines Senders lässt sich dann nur über die
+> Tasten am Gerät regeln (Tubeum kann nur stumm- und lautschalten), und je nach iOS-Version laufen
+> Sender am Klang des Radios vorbei: kein Röhrenklang, das Aufheizen wirkt nur als
+> Stummschaltung. Tubeum erkennt das nach wenigen Sekunden und zeigt dann „Originalton“. Auf
+> Android, Windows, Mac und Linux spielt Tubeum mit vollem Röhrenklang.
 - **PC (Chrome/Edge):** Seite öffnen → Installieren-Symbol in der Adressleiste
 
 ## 2. Der erste Start
@@ -136,7 +143,9 @@ hast, öffnest du unten mit **Datei öffnen …** (bei WhatsApp oder Mail die Da
 
 ![Der Radio-Katalog](anleitung/katalog.webp)
 
-**Laden** holt das Radio einmal herunter und schaltet darauf um – danach spielt es auch ohne Netz.
+**Laden** holt das Radio einmal herunter und schaltet darauf um. Danach braucht das Radio selbst kein Netz mehr – zum Hören von Sendern
+aber schon: Webradio kommt aus dem Internet. Ohne Netz spielen nur deine eigenen Schallplatten
+und Tonbänder (Taste TA bzw. TB).
 
 | Ein neues Radio … | … steht im Regal |
 |---|---|

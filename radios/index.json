@@ -2,6 +2,15 @@
   "format": 1,
   "radios": [
     {
+      "id": "capella663",
+      "name": "Capella 663",
+      "manufacturer": "Philips",
+      "format": 17,
+      "file": "capella663.radio",
+      "size": 1915763,
+      "sha256": "a195e90045a96e17833a0a2255cc7073a7781a3a7a5e8d67ce7cffc7e2f22ffe"
+    },
+    {
       "id": "unbekannt-aus-shanghai",
       "name": "unbekannt aus Shanghai",
       "manufacturer": "Roly",
