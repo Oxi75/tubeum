@@ -18,7 +18,7 @@ ersten Start lädt. Andere Radios sehen anders aus, werden aber genauso bedient.
 5. [Am Handy](#5-am-handy)
 6. [Das Menü des Radios](#6-das-menü-des-radios)
 7. [Radioregal und Radio-Katalog](#7-radioregal-und-radio-katalog)
-8. [Sender & Medien](#8-sender--medien)
+8. [Einstellungen](#8-einstellungen)
 9. [Info, Sprache, neue Version](#9-info-sprache-neue-version)
 10. [Gut zu wissen](#10-gut-zu-wissen)
 
@@ -60,7 +60,7 @@ Radio-Katalog und eine Startbelegung mit öffentlich-rechtlichen Sendern.
 |---|---|---|
 | 1 | **Lautstärke** | Knopf im Kreis drehen – mit dem Finger, der Maus oder dem Mausrad |
 | 2 | **Sender** | Abstimmen: Der Zeiger wandert über die Skala. Zwischen den Sendern rauscht und pfeift es; je genauer eingestellt, desto klarer |
-| 3 | **Tasten** | **AUS** schaltet aus, **LW MW KW UKW** wählen den Wellenbereich und schalten ein, **TA** spielt deine Schallplatten (siehe [Sender & Medien](#8-sender--medien)) |
+| 3 | **Tasten** | **AUS** schaltet aus, **LW MW KW UKW** wählen den Wellenbereich und schalten ein, **TA** spielt deine Schallplatten (siehe [Einstellungen](#8-einstellungen)) |
 | 4 | **Tiefen, Höhen** | Klang einstellen |
 | 5 | **Ferro-Kopter** | dreht die Antenne: Sender auf Lang- und Mittelwelle werden je nach Richtung lauter oder leiser |
 | 6 | **Mono** | schaltet auf Mono |
@@ -126,7 +126,8 @@ Das Menü **☰** oben rechts öffnet die Seitenleiste des Radios:
   ein Radio kannst du eine **eigene Liste** anlegen (z. B. nur amerikanische Sender für ein
   amerikanisches Radio). Sie beginnt als Kopie der Sender, die dieses Radio empfangen kann.
 - Darunter die **Sender**, nach Wellenbereich – antippen stellt das Radio darauf ein.
-- Ganz unten: **Info & Datenschutz** und die **Sprache**.
+- Ganz unten: Versionsnummer und **Info & Datenschutz**. Sprache und Startverhalten stellst du
+  in den [Einstellungen](#8-einstellungen) im Radioregal ein.
 
 ## 7. Radioregal und Radio-Katalog
 
@@ -158,9 +159,9 @@ Radios in ihren echten Größenverhältnissen.
 
 ![Info zu einem Radio](anleitung/radio-info.webp)
 
-## 8. Sender & Medien
+## 8. Einstellungen
 
-Im Radioregal öffnet das Menü **☰** oben links **Sender & Medien** – drei Reiter, alles gilt für
+Im Radioregal öffnet das Menü **☰** oben links die **Einstellungen** – vier Reiter, alles gilt für
 alle Radios.
 
 ### Sender
@@ -202,13 +203,23 @@ Stelle weiter. Jede Liste lässt sich als ZIP mit den Musikdateien exportieren u
 |---|---|
 | ![Schallplatten](anleitung/schallplatten.webp) | ![Tonbänder](anleitung/tonbaender.webp) |
 
+### Sonstiges
+
+- **Beim Start:** womit Tubeum öffnet –
+  - **Letztes Radio, ausgeschaltet** (Voreinstellung),
+  - **Letztes Radio, wie verlassen:** lief es beim Schließen, ist es gleich wieder an, mit warmen
+    Röhren. Zu hören ist es ab dem ersten Antippen (das verlangt der Browser),
+  - **Radioregal:** Tubeum öffnet im Regal, das Radio ist aus.
+- **Sprache:** Deutsch oder Englisch.
+- **Info & Datenschutz**, ein Link auf diese **Anleitung** und die Versionsnummer.
+
 ## 9. Info, Sprache, neue Version
 
-- **Info & Datenschutz** steht ganz unten im Menü des Radios – mit allen Angaben dazu, welche Daten
-  wohin gehen (kurz: fast keine, siehe unten).
-- **Sprache:** Deutsch oder Englisch, ganz unten im Menü umschaltbar.
+- **Info & Datenschutz** steht in den Einstellungen unter **Sonstiges** und ganz unten im Menü des
+  Radios – mit allen Angaben dazu, welche Daten wohin gehen (kurz: fast keine, siehe unten).
+- **Sprache:** Deutsch oder Englisch, in den Einstellungen unter **Sonstiges** umschaltbar.
 - **Neue Version:** Die App meldet sich mit „Neue Version verfügbar“ – antippen zum Aktualisieren.
-  Die Versionsnummer steht unten im Menü.
+  Die Versionsnummer steht unter **Sonstiges** und unten im Menü des Radios.
 
 ![Info & Datenschutz](anleitung/info.webp)
 

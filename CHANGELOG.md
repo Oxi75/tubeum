@@ -4,6 +4,24 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.37.8] – 2026-12-08
+
+### Neu
+- **Beim Start:** Du wählst, womit Tubeum öffnet – mit dem letzten Radio ausgeschaltet (wie
+  bisher), mit dem letzten Radio so, wie du es verlassen hast (lief es, dann gleich wieder mit
+  warmen Röhren; zu hören ab dem ersten Antippen, das verlangt der Browser), oder immer im
+  Radioregal.
+- Neues Radio im Katalog: **Grundig RF 145** (1966) aus eigenen Fotos.
+
+### Geändert
+- Das Menü im Radioregal heißt jetzt **Einstellungen** und hat einen vierten Reiter
+  **Sonstiges**: Startverhalten, Sprache, Info & Datenschutz, Link zur [Anleitung](ANLEITUNG.md)
+  und Versionsnummer. Sprache und Startverhalten stehen nicht mehr im Menü des Radios.
+
+### Behoben
+- Radioregal: Stand unter einem Radio ein großes Gerät, ließ sich das „i“ des oberen Radios nicht
+  anklicken – stattdessen wurde eines der Radios gewählt.
+
 ## [0.37.4] – 2026-12-06
 
 ### Geändert
