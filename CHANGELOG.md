@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.38.0] – 2026-12-09
+
+### Neu
+- **Wellenschalter mit TA/TB:** Ein Drehschalter für die Wellenbereiche kann jetzt auch auf
+  Plattenspieler (TA) oder Tonband (TB) schalten – wie beim echten Gerät. Auf jeder Band-Stellung
+  spielt das Radio wieder Rundfunk, das zuletzt gewählte Band bleibt gemerkt.
+- Radios mit so einem Schalter bieten die Auswahl für Platten bzw. Tonband an.
+
+### Geändert
+- Neue Formatstufe 18. Radios mit TA/TB am Wellenschalter brauchen Tubeum 0.38.0 oder neuer.
+
 ## [0.37.8] – 2026-12-08
 
 ### Neu
