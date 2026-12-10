@@ -159,8 +159,14 @@ Radios in ihren echten Größenverhältnissen; das laufende Radio erkennst du am
 
 **Rechtsklick** bzw. **langes Antippen** auf ein Radio öffnet ein kleines Menü: Info, aus dem
 Regal nehmen oder **Im Regal verschieben** – dann ziehst du das Radio an die gewünschte Stelle,
-eine Leuchtmarke zeigt, wo es landet. Die Reihenfolge bleibt gespeichert; neu geladene Radios
-kommen ans Ende.
+eine Leuchtmarke zeigt, wo es landet. Am PC geht das noch einfacher: Radio mit der Maus anfassen
+und an die neue Stelle ziehen. Die Reihenfolge bleibt gespeichert; neu geladene Radios kommen ans
+Ende.
+
+Über den Regalen wählst du die **Sortierung**: **Eigene** (deine Reihenfolge), **Baujahr** (dann
+nach Hersteller) oder **Hersteller** (dann nach Baujahr). „Eigene“ stellt deine Reihenfolge
+jederzeit wieder her. Verschiebst du ein Radio, während nach Baujahr oder Hersteller sortiert
+ist, wird diese Sortierung zu deiner neuen eigenen Reihenfolge.
 
 ![Info zu einem Radio](anleitung/radio-info.webp)
 

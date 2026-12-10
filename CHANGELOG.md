@@ -4,6 +4,18 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.0] – 2026-12-10
+
+### Neu
+- **Sortieren im Radioregal:** Über den Regalen wählst du **Eigene** (deine Reihenfolge),
+  **Baujahr** (dann nach Hersteller) oder **Hersteller** (dann nach Baujahr). „Eigene“ stellt
+  deine Reihenfolge jederzeit wieder her. Verschiebst du ein Radio, während sortiert ist, wird
+  diese Sortierung zu deiner neuen eigenen Reihenfolge.
+- Am PC/Mac ziehst du Radios im Regal einfach mit der Maus an eine andere Stelle.
+
+### Geändert
+- Der Schimmer um das laufende Radio ist kräftiger und pulsiert nicht mehr.
+
 ## [0.39.0] – 2026-12-10
 
 ### Neu
