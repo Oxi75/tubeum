@@ -153,9 +153,14 @@ und Tonbänder (Taste TA bzw. TB).
 | ![Zaunkönig nach dem Laden](anleitung/radio-geladen.webp) | ![Regal mit zwei Radios](anleitung/regal-zwei.webp) |
 
 Das **ⓘ** am Schild eines Radios zeigt Hersteller, Baujahr und Maße, schaltet es ein oder nimmt es
-mit dem Papierkorb aus dem Regal (auch per Rechtsklick bzw. langem Antippen). Das laufende Radio
-lässt sich nicht herausnehmen; deine Sender bleiben in jedem Fall erhalten. Im Radioregal stehen die
-Radios in ihren echten Größenverhältnissen.
+mit dem Papierkorb aus dem Regal. Am PC geht das auch mit dem **✕**, das beim Überfahren eines
+Radios oben rechts erscheint. Deine Sender bleiben in jedem Fall erhalten. Im Radioregal stehen die
+Radios in ihren echten Größenverhältnissen; das laufende Radio erkennst du am hellen Schimmer.
+
+**Rechtsklick** bzw. **langes Antippen** auf ein Radio öffnet ein kleines Menü: Info, aus dem
+Regal nehmen oder **Im Regal verschieben** – dann ziehst du das Radio an die gewünschte Stelle,
+eine Leuchtmarke zeigt, wo es landet. Die Reihenfolge bleibt gespeichert; neu geladene Radios
+kommen ans Ende.
 
 ![Info zu einem Radio](anleitung/radio-info.webp)
 

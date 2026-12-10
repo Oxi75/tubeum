@@ -4,6 +4,23 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.39.0] – 2026-12-10
+
+### Neu
+- **Radios im Regal verschieben:** Rechtsklick bzw. langes Antippen auf ein Radio → **Im Regal
+  verschieben**, dann das Radio an die gewünschte Stelle ziehen. Eine Leuchtmarke zeigt, wo es
+  landet. Die Reihenfolge bleibt gespeichert; neu geladene Radios kommen ans Ende.
+- Am PC erscheint beim Überfahren eines Radios oben rechts ein **✕** – damit nimmst du es nach
+  Rückfrage aus dem Regal.
+- Das laufende Radio hat im Regal einen hellen, langsam pulsierenden Schimmer.
+
+### Geändert
+- Auch das gerade gewählte bzw. laufende Radio lässt sich jetzt aus dem Regal nehmen; danach ist
+  sein Nachbar gewählt.
+
+### Behoben
+- Schilder unter den Radios überlappten sich, wenn sie breiter als das Radio waren.
+
 ## [0.38.0] – 2026-12-09
 
 ### Neu
