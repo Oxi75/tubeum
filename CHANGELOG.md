@@ -4,6 +4,16 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.6] – 2026-12-10
+
+### Geändert
+- Das Radio füllt die Ansicht besser aus: Eingepasst wird nur noch das Gerät selbst, nicht der
+  leere Rand um das Foto. Beim Drehen bleibt es trotzdem gleich groß.
+- Die Leiste zum Umschalten der Ansichten unten und die Knöpfe oben rechts liegen nicht mehr
+  über dem Radio – Bedienelemente bleiben frei.
+- Das Vorführradio OWF Groß-Super-Stereo 56 kommt in der neuen Fassung mit (neue Bilder,
+  Drucktasten, TB, Suchlaufwippe).
+
 ## [0.40.1] – 2026-12-10
 
 ### Geändert

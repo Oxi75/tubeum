@@ -45,10 +45,10 @@
       "name": "Groß-Super-Stereo 56",
       "manufacturer": "OWF Rundfunkwerke",
       "year": 1956,
-      "format": 4,
+      "format": 18,
       "file": "owf56.radio",
-      "size": 2241298,
-      "sha256": "e66f55d73e58d5927f040964b3f3c538565669d7571237b2fd3378d825a908e4"
+      "size": 1524827,
+      "sha256": "088b7d893d2dc6c5e961ed2723f95844694fdb57248798f75041fcacb8e5aaa4"
     },
     {
       "id": "zaunkoenig",
