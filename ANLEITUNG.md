@@ -217,10 +217,11 @@ Stelle weiter. Jede Liste lässt sich als ZIP mit den Musikdateien exportieren u
 ### Sonstiges
 
 - **Beim Start:** womit Tubeum öffnet –
-  - **Letztes Radio, ausgeschaltet** (Voreinstellung),
-  - **Letztes Radio, wie verlassen:** lief es beim Schließen, ist es gleich wieder an, mit warmen
-    Röhren. Zu hören ist es ab dem ersten Antippen (das verlangt der Browser),
+  - **Letztes Radio, ausgeschaltet** (Voreinstellung): in der Frontansicht,
   - **Radioregal:** Tubeum öffnet im Regal, das Radio ist aus.
+
+  Eingeschaltet startet Tubeum nie. Lag die App nur im Hintergrund, geht es beim Zurückkehren
+  genau dort weiter, wo du warst – ein laufendes Radio spielt weiter.
 - **Sprache:** Deutsch oder Englisch.
 - **Info & Datenschutz**, ein Link auf diese **Anleitung** und die Versionsnummer.
 

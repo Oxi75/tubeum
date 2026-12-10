@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.1] – 2026-12-10
+
+### Geändert
+- Tubeum startet jetzt immer ausgeschaltet: mit dem letzten Radio in der Frontansicht oder im
+  Radioregal. Die Einstellung „Beim Start: Letztes Radio, wie verlassen“ ist entfallen.
+- Lag die App nur im Hintergrund, geht es unverändert an derselben Stelle weiter.
+
 ## [0.40.0] – 2026-12-10
 
 ### Neu
