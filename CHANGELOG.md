@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.9] – 2026-12-11
+
+### Geändert
+- Zurück-Taste auf der Radioansicht: Der Hinweis „Zum Beenden nochmal ‚Zurück‘“ erscheint jetzt
+  zuverlässig (der Schutz wird erst bei der ersten Berührung eingerichtet).
+
+### Neu
+- Info → Technik: „Anzeige-Protokoll einblenden“ – zeigt zur Fehlersuche oben links, was beim
+  Zurückgehen und beim Wechsel in den Hintergrund passiert, samt Bildschirmmaßen. Bleibt nur auf
+  dem Gerät.
+
 ## [0.40.8] – 2026-12-11
 
 ### Geändert
