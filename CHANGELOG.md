@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.10] – 2026-12-11
+
+### Geändert
+- Zurück-Taste: schließt zuerst ein offenes Fenster (Radioregal, Menü, Katalog); sonst erscheint
+  „Zum Beenden nochmal ‚Zurück‘“. Das gilt jetzt auch, wenn Tubeum im Radioregal startet.
+- Statusleiste und Bedientasten des Handys bleiben immer sichtbar, Tubeum liegt dazwischen – sie
+  überdecken die App auch nach der Rückkehr aus dem Hintergrund nicht mehr. Bereits installierte
+  Apps übernehmen das unter Umständen erst nach einer Neuinstallation.
+- Der Schalter „Anzeige-Protokoll einblenden“ steht jetzt im Menü des Radioregals unter
+  „Sonstiges“.
+
 ## [0.40.9] – 2026-12-11
 
 ### Geändert
