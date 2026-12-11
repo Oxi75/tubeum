@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.40.8] – 2026-12-11
+
+### Geändert
+- Zurück-Taste auf der Radioansicht: Ein erstes „Zurück“ zeigt den Hinweis „Zum Beenden nochmal
+  ‚Zurück‘“, erst ein zweites verlässt die App. Vorher landete Firefox auf Android dabei auf
+  einer leeren Seite.
+- Die Ansichtsleiste unten soll nach der Rückkehr aus dem Hintergrund nicht mehr unter den
+  Bedientasten des Handys liegen: Die App misst den sichtbaren Bereich dann neu.
+- Handy im Querformat: Die Knöpfe stehen senkrecht am rechten Rand, die Ansichtsleiste senkrecht
+  am linken – das Radio bekommt die volle Höhe.
+
 ## [0.40.6] – 2026-12-10
 
 ### Geändert
