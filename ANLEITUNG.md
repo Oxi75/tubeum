@@ -59,10 +59,10 @@ Radio-Katalog und eine Startbelegung mit öffentlich-rechtlichen Sendern.
 | Nr. | Element | Was es tut |
 |---|---|---|
 | 1 | **Lautstärke** | Knopf im Kreis drehen – mit dem Finger, der Maus oder dem Mausrad |
-| 2 | **Sender** | Abstimmen: Der Zeiger wandert über die Skala. Zwischen den Sendern rauscht und pfeift es; je genauer eingestellt, desto klarer |
-| 3 | **Tasten** | **AUS** schaltet aus, **LW MW KW UKW** wählen den Wellenbereich und schalten ein, **TA** spielt deine Schallplatten (siehe [Einstellungen](#8-einstellungen)) |
-| 4 | **Tiefen, Höhen** | Klang einstellen |
-| 5 | **Ferro-Kopter** | dreht die Antenne: Sender auf Lang- und Mittelwelle werden je nach Richtung lauter oder leiser |
+| 2 | **Senderwahl** | Abstimmen: Der Zeiger wandert über die Skala. Zwischen den Sendern rauscht und pfeift es; je genauer eingestellt, desto klarer |
+| 3 | **Tasten** | **AUS** schaltet aus, **LW MW KW UKW** wählen den Wellenbereich und schalten ein, **TA** spielt deine Schallplatten, **TB** deine Tonbänder (siehe [Plattenspieler und Tonbandgerät](#plattenspieler-und-tonbandgerät)) |
+| 4 | **Bässe, Höhen** | Klang einstellen |
+| 5 | **Richtantenne** | dreht die Antenne: Sender auf Lang- und Mittelwelle werden je nach Richtung lauter oder leiser |
 | 6 | **Mono** | schaltet auf Mono |
 | 7 | **Suchlauf** | fährt zum nächsten gut empfangbaren Sender (noch einmal drücken hält an) |
 | 8 | **Magisches Auge** | zeigt, wie gut der Sender eingestellt ist; das kleine Feld leuchtet bei Stereo-Empfang |
@@ -241,6 +241,10 @@ Plattenspieler und Tonbandgerät sind **eigene Geräte** neben dem Radio: ein Ph
 Plattenwechsler bzw. ein Tonbandkoffer, wie um 1960. Hat das Radio Tasten für beide (z. B. Grundig
 4090), gibt es beide; hat es nur eine, das Gerät der Liste, die im Menü für diese Taste gewählt
 ist. Radios ohne TA/TB haben keins.
+
+| Plattenspieler | Tonbandgerät |
+|---|---|
+| ![Der Plattenspieler](anleitung/plattenspieler.webp) | ![Das Tonbandgerät](anleitung/tonband.webp) |
 
 - Eingeklappt stehen die Geräte am PC als kleine **Schilder** unten links bereit, am Handy (und in
   kleinen Fenstern) als **runde Knöpfe** in der Knopfleiste unter ☰ – so liegen sie nie über dem

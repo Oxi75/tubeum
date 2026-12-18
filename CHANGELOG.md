@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.45.5] – 2026-12-18
+
+### Geändert
+- **Anleitung:** alle Bilder neu (Menü mit Reitern, Bedienelemente des OWF 56 mit TA/TB), neu mit
+  Bildern von Plattenspieler und Tonbandgerät; Bezeichnungen in der Übersicht angepasst
+  (Senderwahl, Bässe, Richtantenne).
+
 ## [0.45.4] – 2026-12-18
 
 ### Behoben
