@@ -4,6 +4,17 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.45.3] – 2026-12-18
+
+### Behoben
+- **Tonband:** Die Spulen drehen bei der Wiedergabe richtig herum (gegen den Uhrzeigersinn, passend
+  zum Bandweg); die Stopp-Taste ist schwarz beschriftet wie die übrigen Tasten.
+- **Plattenspieler/Tonband:** Nach dem Verschieben des Schiebers unter dem Gerät blieben Zeit und
+  Schieber auf der gezogenen Stelle stehen, obwohl das Stück weiterlief – jetzt läuft die Anzeige
+  weiter.
+- Wird bei ausgeschaltetem Radio ein Band bzw. eine Platte auf ein laufendes Gerät gelegt, läuft
+  es sicher an.
+
 ## [0.45.0] – 2026-12-18
 
 ### Neu
