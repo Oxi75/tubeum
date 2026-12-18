@@ -4,6 +4,34 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.44.2] – 2026-12-18
+
+### Neu
+- **Plattenspieler und Tonbandgerät:** Radios mit den Tasten TA bzw. TB haben jetzt ein eigenes
+  Gerät daneben – einen Phonokoffer mit Plattenwechsler (um 1958) und einen Tonbandkoffer
+  (um 1962). Eingeklappt stehen sie als Schilder unten links bereit; am PC schweben sie neben dem
+  Radio (verschiebbar), am Handy liegen sie unten bzw. im Querformat links.
+- Die Geräte sind unabhängig vom Radio: Platte oder Band wählen und starten geht jederzeit, zu
+  hören ist es erst mit eingeschaltetem Radio und gedrückter Taste TA bzw. TB. Die Taste klappt
+  das Gerät auf, eine andere Quelle klappt es zu – Platte, Stelle und Einstellungen bleiben. Ein
+  gestartetes Gerät dreht sichtbar weiter, die Musik wartet aber an ihrer Stelle.
+- Plattenspieler: Die Platte dreht mit ihrer Drehzahl (Schellack 78, Single 45, LP 33), der
+  Drehzahl-Wähler lässt sich umschalten (16 · 33 · 45 · 78) – schneller und höher bzw. langsamer
+  und tiefer. Der Tonarm zeigt die Stelle; ziehen setzt ihn woanders auf – ohne Lift kratzt die
+  Nadel erst hörbar über die Platte. Lift-Hebel, Start/Stopp mit Anlauf und Auslauf (der Arm
+  bleibt dabei liegen), am Ende kommt die nächste Platte.
+- Tonband: Spulen mit wachsendem Wickel, Klaviertasten ◀◀ ▶ ■ ▶▶ ❚❚ mit Umspulgeräusch, Spulen
+  von Hand wischen, Zählwerk mit Nullstellung, magisches Auge EM87 als Aussteuerung und
+  Geschwindigkeits-Wähler (4,75 · 9,5 · 19 cm/s).
+- Unter dem Gerät: Stelle mit Schieber, voriges/nächstes Stück, Plattenkiste bzw. Bandkartons.
+- **Podcasts als Tonband:** In den Einstellungen unter Tonbänder → „Podcast hinzufügen …“ in der
+  ARD Audiothek und im Podcast-Verzeichnis suchen oder eine Feed-Adresse eingeben. Die Folgen sind
+  die Stücke auf dem Band; jedes Band merkt sich Folge und Stelle („weiter, wo ich war“). Im Menü
+  des Radios stehen die Folgen zur Auswahl. Es gibt nur Podcasts, deren Anbieter die
+  Klangbearbeitung erlaubt.
+- **Sperrbildschirm** bei Platte und Band: Titel bzw. Folge, Fortschritt, 15 s zurück / 30 s vor,
+  nächstes Stück; Pause hält das Gerät an.
+
 ## [0.40.10] – 2026-12-11
 
 ### Geändert

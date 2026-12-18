@@ -195,6 +195,7 @@ von Hand ein.
 
 ![Sender suchen](anleitung/sendersuche.webp)
 
+
 ### Schallplatten und Tonbänder
 
 Radios mit Plattenspieler-Taste (**TA**) spielen deine **Schallplatten**, Radios mit Tonband-Taste
@@ -210,9 +211,68 @@ wählst du Dateien; für jedes Stück stellst du **Art** und **Zustand** ein, un
 Mit den Pfeilen änderst du die Reihenfolge. Wechselst du das Radio, spielt das neue an derselben
 Stelle weiter. Jede Liste lässt sich als ZIP mit den Musikdateien exportieren und importieren.
 
+**Podcasts als Tonband:** In der Liste **Tonbänder** fügt **Podcast hinzufügen …** einen Podcast
+als Band hinzu. Die Suche findet Reihen der **ARD Audiothek** (auch Deutschlandfunk – Hörspiele,
+Krimis, Features) und im allgemeinen Podcast-Verzeichnis; unter **Feed- oder MP3-Adresse** trägst
+du einen Podcast von Hand ein.
+
+- Die Folgen sind die Stücke auf dem Band; sie kommen aus dem Netz, gespeichert wird nichts. In den
+  Listen trägt ein Podcast-Band ein 🎙. Art und Zustand wirken wie bei jedem Band.
+- Das Band spielt **weiter, wo du warst** – auch nach einem anderen Band, einem Radiowechsel oder
+  einem Neustart der App. Das erste Mal beginnt es mit der neuesten Folge. Ist eine Folge zu Ende,
+  kommt die nächstneuere, nach der neuesten die älteste.
+- Im [Menü des Radios](#6-das-menü-des-radios) steht unter dem Band die Liste seiner **Folgen**:
+  antippen spielt eine Folge (ab der gemerkten Stelle), **von vorn** beginnt sie neu.
+- Manche Anbieter sperren das Lesen ihres Feeds im Browser oder erlauben keine Klangbearbeitung –
+  solche Podcasts lassen sich nicht als Band anlegen. Dann hilft oft die Suche (ARD Audiothek).
+
 | Schallplatten | Tonbänder |
 |---|---|
 | ![Schallplatten](anleitung/schallplatten.webp) | ![Tonbänder](anleitung/tonbaender.webp) |
+
+### Plattenspieler und Tonbandgerät
+
+Plattenspieler und Tonbandgerät sind **eigene Geräte** neben dem Radio: ein Phonokoffer mit
+Plattenwechsler bzw. ein Tonbandkoffer, wie um 1960. Hat das Radio Tasten für beide (z. B. Grundig
+4090), gibt es beide; hat es nur eine, das Gerät der Liste, die im Menü für diese Taste gewählt
+ist. Radios ohne TA/TB haben keins.
+
+- Eingeklappt stehen die Geräte als kleine **Schilder** unten links bereit. Antippen klappt eines
+  auf – dort kannst du schon Platte oder Band wählen und starten, auch bei ausgeschaltetem Radio.
+  **Zu hören** ist es erst, wenn das Radio an ist und die Taste **TA** bzw. **TB** gedrückt ist; erst
+  dann läuft es auch.
+- Drückst du die Taste am Radio, klappt das Gerät auf. Wählst du eine andere Quelle, klappt es zu
+  und hält an – es behält aber seinen Zustand (Platte, Stelle, Drehzahl, Start oder Stopp). Hast du
+  es am Gerät gestoppt, bleibt es auch mit der Taste still, bis du es dort startest.
+- Ein gestartetes Gerät **dreht sich** auch, solange eine andere Quelle läuft – Platte bzw. Spulen
+  laufen sichtbar weiter. Die Musik wartet aber an ihrer Stelle, damit du nichts verpasst, und geht
+  erst mit der Taste TA bzw. TB weiter. Der Tonarm steht beim Aufklappen gleich an der richtigen Stelle.
+- Am PC schwebt das Gerät neben dem Radio (am Kopf verschieben), am Handy liegt es unten bzw. im
+  Querformat links, das Radio rückt daneben. **⌄** klappt es ein (am Handy auch mit „Zurück“).
+
+- **Plattenspieler:** Die Platte dreht mit ihrer Drehzahl (Schellack 78, kurze Stücke als
+  45er-Single, sonst Langspielplatte 33), der **Drehzahl-Wähler** stellt sich darauf ein.
+  Antippen schaltet um (16, 33, 45, 78) – mit allen Folgen: schneller und höher bzw. langsamer und
+  tiefer. Eine neue Platte läuft wieder mit ihrer eigenen Drehzahl.
+- Der **Tonarm** zeigt, wo du bist. Fasst du ihn an, während die Nadel aufliegt, schleift sie erst
+  gut eine Sekunde kratzend über die Platte und hebt dann ab; loslassen setzt sie an der neuen Stelle auf.
+  Sanfter geht es mit dem **Lift** (kleiner Hebel): Arm anheben (Pause), in Ruhe hinführen,
+  loslassen. Neben die Platte gelegt, hält der Plattenspieler. **Start/Stopp** schaltet nur den
+  Motor – der Arm bleibt, wo er ist. Liegt die Nadel auf, hörst du den Anlauf bzw. Auslauf (Ton wird
+  schneller und höher bzw. langsamer und tiefer); steht der Arm in der Ruhe, dreht nur der Teller.
+  Eine Platte aus der Kiste oder dem Menü legt den Arm auf. Am Ende einer Platte kommt die nächste.
+- **Tonband:** Die Spulen wickeln von links nach rechts, die volle dreht langsamer. Tasten
+  **◀◀ ▶ ■ ▶▶ ❚❚**: Umspulen ist stumm (man hört nur das Band), ■ hält an, ❚❚ ist die Pause.
+  Seitlich über die Spulen wischen verschiebt das Band von Hand. Das **Zählwerk** zählt wie echt
+  die Spulenumdrehungen – antippen stellt es auf null. Das **magische Auge** (EM87) zeigt die
+  Aussteuerung. Der **Geschwindigkeits-Wähler** zwischen den Spulen stellt sich auf das Band ein
+  (meist 9,5 cm/s); antippen schaltet um (4,75 · 9,5 · 19 cm/s) – schneller und höher bzw.
+  langsamer und tiefer. Ein neues Band läuft wieder mit seiner eigenen Geschwindigkeit.
+- Darunter: Stelle und Länge mit Schieber, **⏮ ⏭** für voriges/nächstes Stück (bei Podcasts die
+  nächste Folge) und deine Plattenkiste bzw. Bandkartons zum Auswählen. **☰** öffnet das Menü mit
+  der Liste und den Folgen.
+- **Sperrbildschirm:** Titel bzw. Folge, Fortschritt, 15 s zurück / 30 s vor, nächstes Stück;
+  Pause hält das Laufwerk an, das Radio bleibt an.
 
 ### Sonstiges
 
@@ -246,8 +306,9 @@ Stelle weiter. Jede Liste lässt sich als ZIP mit den Musikdateien exportieren u
 - **„Originalton“ statt „Röhrenklang“:** Manche Sender erlauben dem Browser keine
   Klangbearbeitung. Sie spielen dann ohne Röhrenklang, nur mit Rauschen und Abstimmeffekt. Die
   Sendersuche zeigt das schon vor dem Speichern an.
-- Die App verbindet sich mit den **Servern der Radiosender** (zum Abspielen) und bei der Sendersuche
-  mit **radio-browser.info**.
+- Die App verbindet sich mit den **Servern der Radiosender und Podcast-Anbieter** (zum Abspielen),
+  bei der Sendersuche mit **radio-browser.info** und beim Hinzufügen eines Podcasts mit der **ARD
+  Audiothek** und der Podcast-Suche von **Apple**.
 - **Einmalige Zählung:** siehe [Der erste Start](#2-der-erste-start) – danach keine weiteren
   Meldungen. Datenschutz bei [GoatCounter](https://www.goatcounter.com/help/privacy).
 - Programme, Sendernamen und Marken gehören den jeweiligen Rundfunkanbietern. Tubeum steht in

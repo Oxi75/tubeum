@@ -108,7 +108,9 @@ Im Radioregal (Menü ☰ oben links) unter **Sender & Medien** – drei Reiter, 
   Keine Cookies, kein Wiedererkennen, danach keine weiteren Meldungen. Ohne diese Zustimmung lässt
   sich die App nicht nutzen.
 - Die App verbindet sich mit den **Servern der Radiosender** (zum Abspielen) und bei der
-  Sendersuche mit **radio-browser.info** (freie Senderdatenbank).
+  Sendersuche mit **radio-browser.info** (freie Senderdatenbank). Für Podcasts sucht sie in der
+  **ARD Audiothek** und im Podcast-Verzeichnis (**Apple-Suche**) und lädt Folgen direkt vom
+  jeweiligen Anbieter.
 - **„Originalton“** statt **„Röhrenklang“**: Manche Sender erlauben dem Browser keine
   Klangbearbeitung. Sie spielen dann ohne Röhrenklang, nur mit Rauschen und Abstimmeffekt.
   Die Sendersuche zeigt das schon vor dem Speichern an.
