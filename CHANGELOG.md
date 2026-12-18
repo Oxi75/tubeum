@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.45.4] – 2026-12-18
+
+### Behoben
+- **Tonband:** Das Band zwischen Spulen und Tonkopf liegt nicht mehr über den Spulen, sondern
+  hinter der vorderen Spulenscheibe (durch die Fenster sichtbar).
+
 ## [0.45.3] – 2026-12-18
 
 ### Behoben
