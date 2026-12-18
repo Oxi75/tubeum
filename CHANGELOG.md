@@ -4,6 +4,26 @@ Alle nennenswerten Änderungen an Tubeum. Format nach
 [Keep a Changelog](https://keepachangelog.com/de/1.1.0/), Versionen nach
 [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.45.0] – 2026-12-18
+
+### Neu
+- **Menü mit Reitern:** Das Menü des Radios hat bei Radios mit TA/TB die Reiter **Senderliste**,
+  **Schallplatten** und **Tonbänder**. Darüber bleiben Radioregal, gemeinsame/eigene Liste sowie
+  Export und Import. ☰ oben rechts öffnet die Senderliste, ☰ am Plattenspieler bzw. Tonband gleich
+  dessen Reiter.
+- **Handy und kleine Fenster:** Eingeklappte Geräte sind runde Knöpfe in der Knopfleiste unter ☰
+  und liegen nicht mehr über dem Radio.
+- Aufgeklapptes Gerät am Handy: Die **Teilung** zwischen Radio und Gerät lässt sich am Griff
+  verschieben (Doppeltipp = zurück), gemerkt für hochkant und quer. Das Gerät wird mit kleiner;
+  wird es knapp, verschwinden nacheinander Plattenkiste bzw. Bandkartons, Überschrift, ☰ und die
+  Abspielleiste.
+
+### Geändert
+- **Plattenspieler und Tonband laufen unabhängig vom Radio**, wie echte Geräte: Steht der
+  Schalter auf Start, läuft es und das Stück schreitet voran – auch bei ausgeschaltetem Radio oder
+  einer anderen Quelle. Auf Stopp steht es, auch wenn TA bzw. TB gedrückt wird. Zu hören ist es
+  weiterhin mit Radio an und Taste TA bzw. TB.
+
 ## [0.44.2] – 2026-12-18
 
 ### Neu

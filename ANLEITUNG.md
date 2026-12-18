@@ -119,13 +119,18 @@ Das Menü **☰** oben rechts öffnet die Seitenleiste des Radios:
 ![Das Menü des Radios](anleitung/menue.webp)
 
 - **Radioregal** ganz oben: zu allen deinen Radios (siehe unten).
-- **Eingestellt:** welcher Wellenbereich, welche Frequenz, welcher Sender.
-- **An der Taste TA spielen:** Hat das Radio nur eine Taste für Plattenspieler bzw. Tonband, wählst
-  du hier, ob dort Schallplatten oder Tonbänder laufen.
 - **Gemeinsame Liste / Eigene Liste:** Normalerweise empfangen alle Radios dieselbe Senderliste. Für
   ein Radio kannst du eine **eigene Liste** anlegen (z. B. nur amerikanische Sender für ein
   amerikanisches Radio). Sie beginnt als Kopie der Sender, die dieses Radio empfangen kann.
-- Darunter die **Sender**, nach Wellenbereich – antippen stellt das Radio darauf ein.
+  Darunter Export und Import der Liste.
+- Hat das Radio TA bzw. TB, gibt es **Reiter**: **Senderliste** und je Taste **Schallplatten**
+  bzw. **Tonbänder**. Mit ☰ oben rechts geöffnet ist die Senderliste gewählt, mit ☰ am
+  Plattenspieler bzw. Tonbandgerät dessen Reiter.
+- **Senderliste:** oben **Eingestellt** (Wellenbereich, Frequenz, Sender), darunter die **Sender**
+  nach Wellenbereich – antippen stellt das Radio darauf ein.
+- **Schallplatten / Tonbänder:** deine Stücke bzw. Podcasts für diese Taste. Hat das Radio nur eine
+  Taste für Plattenspieler bzw. Tonband, wählst du hier oben, ob dort Schallplatten oder Tonbänder
+  laufen.
 - Ganz unten: Versionsnummer und **Info & Datenschutz**. Sprache und Startverhalten stellst du
   in den [Einstellungen](#8-einstellungen) im Radioregal ein.
 
@@ -221,7 +226,7 @@ du einen Podcast von Hand ein.
 - Das Band spielt **weiter, wo du warst** – auch nach einem anderen Band, einem Radiowechsel oder
   einem Neustart der App. Das erste Mal beginnt es mit der neuesten Folge. Ist eine Folge zu Ende,
   kommt die nächstneuere, nach der neuesten die älteste.
-- Im [Menü des Radios](#6-das-menü-des-radios) steht unter dem Band die Liste seiner **Folgen**:
+- Im [Menü des Radios](#6-das-menü-des-radios) (Reiter Tonbänder) steht unter dem Band die Liste seiner **Folgen**:
   antippen spielt eine Folge (ab der gemerkten Stelle), **von vorn** beginnt sie neu.
 - Manche Anbieter sperren das Lesen ihres Feeds im Browser oder erlauben keine Klangbearbeitung –
   solche Podcasts lassen sich nicht als Band anlegen. Dann hilft oft die Suche (ARD Audiothek).
@@ -237,18 +242,22 @@ Plattenwechsler bzw. ein Tonbandkoffer, wie um 1960. Hat das Radio Tasten für b
 4090), gibt es beide; hat es nur eine, das Gerät der Liste, die im Menü für diese Taste gewählt
 ist. Radios ohne TA/TB haben keins.
 
-- Eingeklappt stehen die Geräte als kleine **Schilder** unten links bereit. Antippen klappt eines
-  auf – dort kannst du schon Platte oder Band wählen und starten, auch bei ausgeschaltetem Radio.
-  **Zu hören** ist es erst, wenn das Radio an ist und die Taste **TA** bzw. **TB** gedrückt ist; erst
-  dann läuft es auch.
-- Drückst du die Taste am Radio, klappt das Gerät auf. Wählst du eine andere Quelle, klappt es zu
-  und hält an – es behält aber seinen Zustand (Platte, Stelle, Drehzahl, Start oder Stopp). Hast du
-  es am Gerät gestoppt, bleibt es auch mit der Taste still, bis du es dort startest.
-- Ein gestartetes Gerät **dreht sich** auch, solange eine andere Quelle läuft – Platte bzw. Spulen
-  laufen sichtbar weiter. Die Musik wartet aber an ihrer Stelle, damit du nichts verpasst, und geht
-  erst mit der Taste TA bzw. TB weiter. Der Tonarm steht beim Aufklappen gleich an der richtigen Stelle.
+- Eingeklappt stehen die Geräte am PC als kleine **Schilder** unten links bereit, am Handy (und in
+  kleinen Fenstern) als **runde Knöpfe** in der Knopfleiste unter ☰ – so liegen sie nie über dem
+  Radio. Antippen klappt eines auf – dort wählst du Platte oder Band und startest es, auch bei
+  ausgeschaltetem Radio.
+- Die Geräte laufen **unabhängig vom Radio**, wie echte: Steht der Schalter auf **Start**, dreht
+  die Platte bzw. läuft das Band und das Stück schreitet voran – egal, ob das Radio aus ist, Radio
+  spielt oder die andere Taste gedrückt ist. Auf **Stopp** steht es, auch wenn du TA bzw. TB
+  drückst. **Zu hören** ist es, wenn das Radio an ist und die Taste **TA** bzw. **TB** gedrückt ist.
+- Drückst du die Taste am Radio, klappt das Gerät auf; wählst du eine andere Quelle, klappt es zu –
+  es läuft dabei weiter bzw. bleibt stehen, wie eingestellt. Der Tonarm steht beim Aufklappen
+  gleich an der richtigen Stelle.
 - Am PC schwebt das Gerät neben dem Radio (am Kopf verschieben), am Handy liegt es unten bzw. im
-  Querformat links, das Radio rückt daneben. **⌄** klappt es ein (am Handy auch mit „Zurück“).
+  Querformat links, das Radio rückt daneben. Am **Griff** (Strich am Rand zum Radio) verschiebst
+  du die Teilung – mehr Platz fürs Radio oder fürs Gerät; Doppeltipp stellt sie zurück. Wird das
+  Gerät klein, verschwinden nacheinander Plattenkiste bzw. Bandkartons, Überschrift, ☰ und die
+  Abspielleiste. **⌄** klappt es ein (am Handy auch mit „Zurück“).
 
 - **Plattenspieler:** Die Platte dreht mit ihrer Drehzahl (Schellack 78, kurze Stücke als
   45er-Single, sonst Langspielplatte 33), der **Drehzahl-Wähler** stellt sich darauf ein.
@@ -269,8 +278,8 @@ ist. Radios ohne TA/TB haben keins.
   (meist 9,5 cm/s); antippen schaltet um (4,75 · 9,5 · 19 cm/s) – schneller und höher bzw.
   langsamer und tiefer. Ein neues Band läuft wieder mit seiner eigenen Geschwindigkeit.
 - Darunter: Stelle und Länge mit Schieber, **⏮ ⏭** für voriges/nächstes Stück (bei Podcasts die
-  nächste Folge) und deine Plattenkiste bzw. Bandkartons zum Auswählen. **☰** öffnet das Menü mit
-  der Liste und den Folgen.
+  nächste Folge) und deine Plattenkiste bzw. Bandkartons zum Auswählen. **☰** öffnet das Menü des
+  Radios im Reiter Schallplatten bzw. Tonbänder (Liste und Folgen).
 - **Sperrbildschirm:** Titel bzw. Folge, Fortschritt, 15 s zurück / 30 s vor, nächstes Stück;
   Pause hält das Laufwerk an, das Radio bleibt an.
 
